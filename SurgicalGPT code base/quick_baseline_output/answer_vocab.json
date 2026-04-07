@@ -1,0 +1,10 @@
+{
+  "kidney": 0,
+  "Looping": 1,
+  "Tissue_Manipulation": 2,
+  "Idle": 3,
+  "left-top": 4,
+  "right-top": 5,
+  "right-bottom": 6,
+  "left-bottom": 7
+}

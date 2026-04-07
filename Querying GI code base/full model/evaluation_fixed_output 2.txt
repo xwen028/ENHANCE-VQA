@@ -1,0 +1,58 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+======================================================================
+FLORENCE-2 VQA - FIXED EVALUATION (v2)
+======================================================================
+Start time: 2025-12-28 00:26:35
+
+Device: NVIDIA L40S
+Model path: ./florence2_full_training/final_model
+Output: ./florence2_full_training/metrics_fixed.json
+
+======================================================================
+LOADING MODEL
+======================================================================
+✓ Model loaded from: ./florence2_full_training/final_model
+✓ Model dtype: torch.float16
+
+======================================================================
+LOADING VALIDATION DATASET
+======================================================================
+✓ Validation samples: 5,885
+
+======================================================================
+GENERATING PREDICTIONS
+======================================================================
+This will take ~25-30 minutes...
+
+Traceback (most recent call last):
+  File "/home/xingdi/florence2_training/evaluate_model_fixed.py", line 122, in <module>
+    generated_ids = model.generate(
+  File "/home/xingdi/.local/lib/python3.10/site-packages/peft/peft_model.py", line 2048, in generate
+    outputs = self.base_model.generate(*args, **kwargs)
+  File "/home/xingdi/.cache/huggingface/modules/transformers_modules/microsoft/Florence_hyphen_2_hyphen_base/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac/modeling_florence2.py", line 2795, in generate
+    return self.language_model.generate(
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/transformers/generation/utils.py", line 2465, in generate
+    model_kwargs = self._prepare_encoder_decoder_kwargs_for_generation(
+  File "/home/xingdi/.local/lib/python3.10/site-packages/transformers/generation/utils.py", line 861, in _prepare_encoder_decoder_kwargs_for_generation
+    model_kwargs["encoder_outputs"]: ModelOutput = encoder(**encoder_kwargs)  # type: ignore
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/xingdi/.cache/huggingface/modules/transformers_modules/microsoft/Florence_hyphen_2_hyphen_base/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac/modeling_florence2.py", line 1624, in forward
+    layer_outputs = encoder_layer(
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/xingdi/.cache/huggingface/modules/transformers_modules/microsoft/Florence_hyphen_2_hyphen_base/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac/modeling_florence2.py", line 1262, in forward
+    hidden_states, attn_weights, _ = self.self_attn(
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/xingdi/.cache/huggingface/modules/transformers_modules/microsoft/Florence_hyphen_2_hyphen_base/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac/modeling_florence2.py", line 1191, in forward
+    attn_output = torch.nn.functional.scaled_dot_product_attention(
+RuntimeError: The expanded size of the tensor (598) must match the existing size (21) at non-singleton dimension 3.  Target sizes: [4, 12, 598, 598].  Tensor sizes: [4, 1, 21, 21]

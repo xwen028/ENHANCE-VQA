@@ -1,0 +1,51 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+======================================================================
+FLORENCE-2 VQA - FIXED EVALUATION
+======================================================================
+Start time: 2025-12-28 00:18:19
+
+Device: NVIDIA L40S
+Model path: ./florence2_full_training/final_model
+Output: ./florence2_full_training/metrics_fixed.json
+
+======================================================================
+LOADING MODEL
+======================================================================
+✓ Model loaded from: ./florence2_full_training/final_model
+
+======================================================================
+LOADING VALIDATION DATASET
+======================================================================
+✓ Validation samples: 5,885
+
+======================================================================
+GENERATING PREDICTIONS
+======================================================================
+This will take ~25-30 minutes...
+
+Traceback (most recent call last):
+  File "/home/xingdi/florence2_training/evaluate_model_fixed.py", line 116, in <module>
+    generated_ids = model.generate(
+  File "/home/xingdi/.local/lib/python3.10/site-packages/peft/peft_model.py", line 2048, in generate
+    outputs = self.base_model.generate(*args, **kwargs)
+  File "/home/xingdi/.cache/huggingface/modules/transformers_modules/microsoft/Florence_hyphen_2_hyphen_base/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac/modeling_florence2.py", line 2792, in generate
+    image_features = self._encode_image(pixel_values)
+  File "/home/xingdi/.cache/huggingface/modules/transformers_modules/microsoft/Florence_hyphen_2_hyphen_base/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac/modeling_florence2.py", line 2602, in _encode_image
+    x = self.vision_tower.forward_features_unpool(pixel_values)
+  File "/home/xingdi/.cache/huggingface/modules/transformers_modules/microsoft/Florence_hyphen_2_hyphen_base/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac/modeling_florence2.py", line 625, in forward_features_unpool
+    x, input_size = conv(x, input_size)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/xingdi/.cache/huggingface/modules/transformers_modules/microsoft/Florence_hyphen_2_hyphen_base/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac/modeling_florence2.py", line 325, in forward
+    x = self.proj(x)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1736, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1747, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 554, in forward
+    return self._conv_forward(input, self.weight, self.bias)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/modules/conv.py", line 549, in _conv_forward
+    return F.conv2d(
+RuntimeError: Input type (float) and bias type (c10::Half) should be the same

@@ -1,0 +1,412 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+============================================================
+FLORENCE-2 VQA QUICK DEMONSTRATION - FIXED
+============================================================
+Start time: 2025-12-22 13:25:31
+Device: NVIDIA RTX A5000
+PyTorch: 2.5.1+cu121
+
+============================================================
+HYPERPARAMETERS
+============================================================
+  model: microsoft/Florence-2-base
+  subset_train: 1000
+  subset_val: 200
+  num_epochs: 2
+  learning_rate: 2.3975e-05
+  batch_size_per_device: 2
+  gradient_accumulation_steps: 8
+  effective_batch_size: 16
+  weight_decay: 0.071
+  lora_rank: 16
+  lora_alpha: 32
+  lora_dropout: 0.05478
+  lora_target_modules: ['q_proj', 'v_proj']
+  seed: 42
+  fp16: True
+
+============================================================
+LOADING MODEL AND PROCESSOR
+============================================================
+✅ Model loaded: 231,414,016 params
+
+============================================================
+APPLYING LORA
+============================================================
+Trainable: 884,736 (0.3809%)
+
+============================================================
+LOADING DATASET
+============================================================
+Full dataset: 58,849
+✅ Train: 1,000
+✅ Val: 200
+
+============================================================
+PREPROCESSING
+============================================================
+Preprocessing train:   0%|          | 0/1000 [00:00<?, ? examples/s]Preprocessing train:   3%|▎         | 32/1000 [00:02<01:12, 13.35 examples/s]Preprocessing train:   6%|▋         | 64/1000 [00:04<00:56, 16.55 examples/s]Preprocessing train:  10%|▉         | 96/1000 [00:06<00:57, 15.85 examples/s]Preprocessing train:  13%|█▎        | 128/1000 [00:07<00:49, 17.52 examples/s]Preprocessing train:  16%|█▌        | 160/1000 [00:09<00:45, 18.45 examples/s]Preprocessing train:  19%|█▉        | 192/1000 [00:10<00:42, 18.95 examples/s]Preprocessing train:  22%|██▏       | 224/1000 [00:12<00:40, 19.19 examples/s]Preprocessing train:  26%|██▌       | 256/1000 [00:14<00:41, 17.99 examples/s]Preprocessing train:  29%|██▉       | 288/1000 [00:16<00:38, 18.66 examples/s]Preprocessing train:  32%|███▏      | 320/1000 [00:17<00:35, 19.31 examples/s]Preprocessing train:  35%|███▌      | 352/1000 [00:18<00:32, 20.23 examples/s]Preprocessing train:  38%|███▊      | 384/1000 [00:20<00:29, 21.03 examples/s]Preprocessing train:  42%|████▏     | 416/1000 [00:21<00:27, 21.09 examples/s]Preprocessing train:  45%|████▍     | 448/1000 [00:23<00:26, 20.64 examples/s]Preprocessing train:  48%|████▊     | 480/1000 [00:25<00:24, 20.80 examples/s]Preprocessing train:  51%|█████     | 512/1000 [00:26<00:24, 19.93 examples/s]Preprocessing train:  54%|█████▍    | 544/1000 [00:29<00:26, 17.49 examples/s]Preprocessing train:  58%|█████▊    | 576/1000 [00:30<00:23, 17.88 examples/s]Preprocessing train:  61%|██████    | 608/1000 [00:32<00:20, 19.01 examples/s]Preprocessing train:  64%|██████▍   | 640/1000 [00:33<00:18, 19.50 examples/s]Preprocessing train:  67%|██████▋   | 672/1000 [00:35<00:17, 18.99 examples/s]Preprocessing train:  70%|███████   | 704/1000 [00:37<00:17, 16.84 examples/s]Preprocessing train:  74%|███████▎  | 736/1000 [00:39<00:15, 16.72 examples/s]Preprocessing train:  77%|███████▋  | 768/1000 [00:42<00:14, 16.21 examples/s]Preprocessing train:  80%|████████  | 800/1000 [00:43<00:11, 17.32 examples/s]Preprocessing train:  83%|████████▎ | 832/1000 [00:45<00:09, 18.20 examples/s]Preprocessing train:  86%|████████▋ | 864/1000 [00:46<00:07, 18.42 examples/s]Preprocessing train:  90%|████████▉ | 896/1000 [00:48<00:05, 18.78 examples/s]Preprocessing train:  93%|█████████▎| 928/1000 [00:49<00:03, 19.45 examples/s]Preprocessing train:  96%|█████████▌| 960/1000 [00:51<00:02, 19.52 examples/s]Preprocessing train:  99%|█████████▉| 992/1000 [00:53<00:00, 19.93 examples/s]Preprocessing train: 100%|██████████| 1000/1000 [00:53<00:00, 19.97 examples/s]Preprocessing train: 100%|██████████| 1000/1000 [00:54<00:00, 18.37 examples/s]
+Preprocessing eval:   0%|          | 0/200 [00:00<?, ? examples/s]Preprocessing eval:  16%|█▌        | 32/200 [00:01<00:08, 19.34 examples/s]Preprocessing eval:  32%|███▏      | 64/200 [00:03<00:07, 19.33 examples/s]Preprocessing eval:  48%|████▊     | 96/200 [00:04<00:05, 19.91 examples/s]Preprocessing eval:  64%|██████▍   | 128/200 [00:06<00:03, 20.41 examples/s]Preprocessing eval:  80%|████████  | 160/200 [00:07<00:01, 20.22 examples/s]Preprocessing eval:  96%|█████████▌| 192/200 [00:09<00:00, 20.09 examples/s]Preprocessing eval: 100%|██████████| 200/200 [00:09<00:00, 20.24 examples/s]Preprocessing eval: 100%|██████████| 200/200 [00:10<00:00, 19.31 examples/s]
+[nltk_data] Downloading package wordnet to /home/xingdi/nltk_data...
+[nltk_data]   Package wordnet is already up-to-date!
+[nltk_data] Downloading package punkt_tab to /home/xingdi/nltk_data...
+[nltk_data]   Package punkt_tab is already up-to-date!
+[nltk_data] Downloading package omw-1.4 to /home/xingdi/nltk_data...
+[nltk_data]   Package omw-1.4 is already up-to-date!
+✅ Train processed: 1,000
+✅ Val processed: 200
+
+============================================================
+LOADING METRICS
+============================================================
+✅ Metrics loaded
+
+============================================================
+TRAINING CONFIG
+============================================================
+✅ Configured
+   Effective batch: 16
+   Steps/epoch: 62
+   Total steps: 124
+
+============================================================
+INITIALIZING TRAINER
+============================================================
+✅ Trainer initialized
+
+============================================================
+TRAINING
+============================================================
+  0%|          | 0/64 [00:00<?, ?it/s]huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/parallel/_functions.py:71: UserWarning: Was asked to gather along dimension 0, but all input tensors were scalars; will instead unsqueeze and return a vector.
+  warnings.warn(
+  2%|▏         | 1/64 [00:16<17:48, 16.96s/it]  3%|▎         | 2/64 [00:19<08:38,  8.36s/it]  5%|▍         | 3/64 [00:28<08:51,  8.71s/it]  6%|▋         | 4/64 [00:35<08:02,  8.03s/it]  8%|▊         | 5/64 [00:44<08:07,  8.26s/it]  9%|▉         | 6/64 [00:50<07:15,  7.51s/it] 11%|█         | 7/64 [00:59<07:43,  8.13s/it] 12%|█▎        | 8/64 [01:08<07:41,  8.24s/it] 14%|█▍        | 9/64 [01:14<07:00,  7.65s/it] 16%|█▌        | 10/64 [01:20<06:29,  7.22s/it]                                                16%|█▌        | 10/64 [01:20<06:29,  7.22s/it] 17%|█▋        | 11/64 [01:27<06:12,  7.03s/it] 19%|█▉        | 12/64 [01:33<05:58,  6.88s/it] 20%|██        | 13/64 [01:41<05:56,  6.99s/it] 22%|██▏       | 14/64 [01:47<05:41,  6.83s/it] 23%|██▎       | 15/64 [01:56<06:07,  7.50s/it] 25%|██▌       | 16/64 [02:02<05:42,  7.14s/it] 27%|██▋       | 17/64 [02:14<06:43,  8.59s/it] 28%|██▊       | 18/64 [02:20<05:59,  7.83s/it] 30%|██▉       | 19/64 [02:27<05:38,  7.52s/it] 31%|███▏      | 20/64 [02:33<05:14,  7.14s/it]                                                31%|███▏      | 20/64 [02:33<05:14,  7.14s/it] 33%|███▎      | 21/64 [02:41<05:07,  7.15s/it] 34%|███▍      | 22/64 [02:49<05:21,  7.65s/it] 36%|███▌      | 23/64 [02:56<04:58,  7.29s/it] 38%|███▊      | 24/64 [03:03<04:45,  7.13s/it] 39%|███▉      | 25/64 [03:09<04:31,  6.96s/it] 41%|████      | 26/64 [03:15<04:15,  6.73s/it] 42%|████▏     | 27/64 [03:23<04:18,  7.00s/it] 44%|████▍     | 28/64 [03:29<04:03,  6.78s/it] 45%|████▌     | 29/64 [03:36<03:55,  6.73s/it] 47%|████▋     | 30/64 [03:43<03:54,  6.89s/it]                                                47%|████▋     | 30/64 [03:43<03:54,  6.89s/it] 48%|████▊     | 31/64 [03:47<03:16,  5.97s/it] 50%|█████     | 32/64 [03:48<02:21,  4.41s/it]{'loss': 7.8929, 'grad_norm': 6.250604629516602, 'learning_rate': 2.0978125e-05, 'epoch': 0.32}
+{'loss': 7.544, 'grad_norm': 6.319301605224609, 'learning_rate': 1.723203125e-05, 'epoch': 0.64}
+{'loss': 7.1463, 'grad_norm': 6.418149471282959, 'learning_rate': 1.34859375e-05, 'epoch': 0.96}
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+
+  0%|          | 0/100 [00:00<?, ?it/s][A
+  2%|▏         | 2/100 [00:00<00:06, 14.12it/s][A
+  4%|▍         | 4/100 [00:00<00:10,  9.20it/s][A
+  6%|▌         | 6/100 [00:01<00:30,  3.09it/s][A
+  7%|▋         | 7/100 [00:01<00:25,  3.60it/s][A
+  8%|▊         | 8/100 [00:02<00:25,  3.55it/s][A
+  9%|▉         | 9/100 [00:03<00:44,  2.04it/s][A
+ 10%|█         | 10/100 [00:04<00:57,  1.57it/s][A
+ 11%|█         | 11/100 [00:04<00:48,  1.83it/s][A
+ 12%|█▏        | 12/100 [00:04<00:37,  2.34it/s][A
+ 13%|█▎        | 13/100 [00:04<00:29,  2.95it/s][A
+ 14%|█▍        | 14/100 [00:05<00:49,  1.73it/s][A
+ 15%|█▌        | 15/100 [00:05<00:38,  2.23it/s][A
+ 16%|█▌        | 16/100 [00:06<00:30,  2.79it/s][A
+ 17%|█▋        | 17/100 [00:06<00:24,  3.42it/s][A
+ 18%|█▊        | 18/100 [00:07<00:47,  1.74it/s][A
+ 19%|█▉        | 19/100 [00:07<00:36,  2.25it/s][A
+ 20%|██        | 20/100 [00:09<01:03,  1.26it/s][A
+ 21%|██        | 21/100 [00:09<00:51,  1.52it/s][A
+ 22%|██▏       | 22/100 [00:09<00:39,  2.00it/s][A
+ 23%|██▎       | 23/100 [00:09<00:30,  2.56it/s][A
+ 24%|██▍       | 24/100 [00:10<00:38,  1.99it/s][A
+ 25%|██▌       | 25/100 [00:11<00:39,  1.92it/s][A
+ 26%|██▌       | 26/100 [00:11<00:30,  2.47it/s][A
+ 27%|██▋       | 27/100 [00:11<00:23,  3.09it/s][A
+ 28%|██▊       | 28/100 [00:12<00:49,  1.46it/s][A
+ 29%|██▉       | 29/100 [00:14<01:09,  1.03it/s][A
+ 30%|███       | 30/100 [00:14<00:50,  1.38it/s][A
+ 31%|███       | 31/100 [00:15<00:41,  1.67it/s][A
+ 32%|███▏      | 32/100 [00:15<00:31,  2.16it/s][A
+ 33%|███▎      | 33/100 [00:15<00:35,  1.89it/s][A
+ 34%|███▍      | 34/100 [00:16<00:36,  1.80it/s][A
+ 35%|███▌      | 35/100 [00:16<00:28,  2.30it/s][A
+ 36%|███▌      | 36/100 [00:16<00:22,  2.90it/s][A
+ 37%|███▋      | 37/100 [00:18<00:45,  1.39it/s][A
+ 38%|███▊      | 38/100 [00:19<00:59,  1.05it/s][A
+ 39%|███▉      | 39/100 [00:20<00:43,  1.40it/s][A
+ 40%|████      | 40/100 [00:20<00:32,  1.87it/s][A
+ 41%|████      | 41/100 [00:20<00:27,  2.13it/s][A
+ 42%|████▏     | 42/100 [00:21<00:35,  1.64it/s][A
+ 43%|████▎     | 43/100 [00:21<00:27,  2.08it/s][A
+ 44%|████▍     | 44/100 [00:21<00:20,  2.67it/s][A
+ 45%|████▌     | 45/100 [00:21<00:18,  2.94it/s][A
+ 46%|████▌     | 46/100 [00:23<00:34,  1.58it/s][A
+ 47%|████▋     | 47/100 [00:25<00:51,  1.04it/s][A
+ 48%|████▊     | 48/100 [00:25<00:37,  1.40it/s][A
+ 49%|████▉     | 49/100 [00:26<00:48,  1.05it/s][A
+ 50%|█████     | 50/100 [00:26<00:35,  1.41it/s][A
+ 51%|█████     | 51/100 [00:27<00:30,  1.61it/s][A
+ 52%|█████▏    | 52/100 [00:27<00:25,  1.90it/s][A
+ 53%|█████▎    | 53/100 [00:28<00:27,  1.71it/s][A
+ 54%|█████▍    | 54/100 [00:28<00:20,  2.23it/s][A
+ 55%|█████▌    | 55/100 [00:28<00:18,  2.40it/s][A
+ 56%|█████▌    | 56/100 [00:28<00:15,  2.82it/s][A
+ 57%|█████▋    | 57/100 [00:29<00:23,  1.83it/s][A
+ 58%|█████▊    | 58/100 [00:30<00:17,  2.37it/s][A
+ 59%|█████▉    | 59/100 [00:31<00:30,  1.35it/s][A
+ 60%|██████    | 60/100 [00:33<00:38,  1.03it/s][A
+ 61%|██████    | 61/100 [00:33<00:33,  1.16it/s][A
+ 62%|██████▏   | 62/100 [00:33<00:24,  1.56it/s][A
+ 63%|██████▎   | 63/100 [00:33<00:18,  2.03it/s][A
+ 64%|██████▍   | 64/100 [00:34<00:20,  1.76it/s][A
+ 65%|██████▌   | 65/100 [00:35<00:20,  1.74it/s][A
+ 66%|██████▌   | 66/100 [00:35<00:15,  2.24it/s][A
+ 67%|██████▋   | 67/100 [00:35<00:11,  2.84it/s][A
+ 68%|██████▊   | 68/100 [00:37<00:22,  1.42it/s][A
+ 69%|██████▉   | 69/100 [00:38<00:28,  1.08it/s][A
+ 70%|███████   | 70/100 [00:38<00:20,  1.45it/s][A
+ 71%|███████   | 71/100 [00:39<00:18,  1.58it/s][A
+ 72%|███████▏  | 72/100 [00:39<00:13,  2.06it/s][A
+ 73%|███████▎  | 73/100 [00:39<00:14,  1.86it/s][A
+ 74%|███████▍  | 74/100 [00:40<00:12,  2.03it/s][A
+ 75%|███████▌  | 75/100 [00:40<00:11,  2.21it/s][A
+ 76%|███████▌  | 76/100 [00:40<00:08,  2.79it/s][A
+ 77%|███████▋  | 77/100 [00:41<00:10,  2.19it/s][A
+ 78%|███████▊  | 78/100 [00:41<00:08,  2.50it/s][A
+ 79%|███████▉  | 79/100 [00:42<00:09,  2.30it/s][A
+ 80%|████████  | 80/100 [00:42<00:06,  2.88it/s][A
+ 81%|████████  | 81/100 [00:43<00:12,  1.51it/s][A
+ 82%|████████▏ | 82/100 [00:43<00:09,  1.98it/s][A
+ 83%|████████▎ | 83/100 [00:44<00:07,  2.29it/s][A
+ 84%|████████▍ | 84/100 [00:45<00:11,  1.39it/s][A
+ 85%|████████▌ | 85/100 [00:45<00:08,  1.84it/s][A
+ 86%|████████▌ | 86/100 [00:45<00:05,  2.38it/s][A
+ 87%|████████▋ | 87/100 [00:46<00:04,  2.98it/s][A
+ 88%|████████▊ | 88/100 [00:47<00:06,  1.74it/s][A
+ 89%|████████▉ | 89/100 [00:47<00:04,  2.22it/s][A
+ 90%|█████████ | 90/100 [00:47<00:03,  2.80it/s][A
+ 91%|█████████ | 91/100 [00:48<00:04,  1.98it/s][A
+ 92%|█████████▏| 92/100 [00:49<00:06,  1.24it/s][A
+ 93%|█████████▎| 93/100 [00:49<00:04,  1.66it/s][A
+ 94%|█████████▍| 94/100 [00:50<00:02,  2.18it/s][A
+ 95%|█████████▌| 95/100 [00:50<00:02,  2.36it/s][A
+ 96%|█████████▌| 96/100 [00:50<00:01,  2.97it/s][A
+ 97%|█████████▋| 97/100 [00:50<00:00,  3.65it/s][A
+ 98%|█████████▊| 98/100 [00:50<00:00,  4.37it/s][A
+ 99%|█████████▉| 99/100 [00:50<00:00,  5.01it/s][A
+100%|██████████| 100/100 [00:51<00:00,  4.74it/s][A                                               
+                                                 [A 50%|█████     | 32/64 [04:45<02:21,  4.41s/it]
+100%|██████████| 100/100 [00:51<00:00,  4.74it/s][A
+                                                 [A⚠️ Metrics error: float division by zero
+{'eval_loss': 7.5859375, 'eval_bleu': 0.0, 'eval_rouge1': 0.0, 'eval_rouge2': 0.0, 'eval_rougeL': 0.0, 'eval_meteor': 0.0, 'eval_runtime': 57.1023, 'eval_samples_per_second': 3.502, 'eval_steps_per_second': 1.751, 'epoch': 1.0}
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/parallel/_functions.py:71: UserWarning: Was asked to gather along dimension 0, but all input tensors were scalars; will instead unsqueeze and return a vector.
+  warnings.warn(
+ 52%|█████▏    | 33/64 [05:13<14:46, 28.61s/it] 53%|█████▎    | 34/64 [05:19<10:57, 21.91s/it] 55%|█████▍    | 35/64 [05:25<08:16, 17.12s/it] 56%|█████▋    | 36/64 [05:35<07:01, 15.04s/it] 58%|█████▊    | 37/64 [05:42<05:38, 12.53s/it] 59%|█████▉    | 38/64 [05:48<04:34, 10.54s/it] 61%|██████    | 39/64 [05:57<04:13, 10.14s/it] 62%|██████▎   | 40/64 [06:06<03:56,  9.87s/it]                                                62%|██████▎   | 40/64 [06:06<03:56,  9.87s/it] 64%|██████▍   | 41/64 [06:16<03:45,  9.79s/it] 66%|██████▌   | 42/64 [06:22<03:12,  8.75s/it] 67%|██████▋   | 43/64 [06:32<03:09,  9.00s/it] 69%|██████▉   | 44/64 [06:38<02:44,  8.22s/it] 70%|███████   | 45/64 [06:47<02:41,  8.48s/it] 72%|███████▏  | 46/64 [06:59<02:52,  9.60s/it] 73%|███████▎  | 47/64 [07:06<02:28,  8.76s/it] 75%|███████▌  | 48/64 [07:16<02:23,  8.95s/it] 77%|███████▋  | 49/64 [07:21<02:00,  8.00s/it] 78%|███████▊  | 50/64 [07:29<01:51,  7.99s/it]                                                78%|███████▊  | 50/64 [07:29<01:51,  7.99s/it] 80%|███████▉  | 51/64 [07:35<01:36,  7.39s/it] 81%|████████▏ | 52/64 [07:42<01:26,  7.20s/it] 83%|████████▎ | 53/64 [07:50<01:19,  7.26s/it] 84%|████████▍ | 54/64 [07:56<01:09,  6.95s/it] 86%|████████▌ | 55/64 [08:02<01:01,  6.80s/it] 88%|████████▊ | 56/64 [08:09<00:53,  6.66s/it] 89%|████████▉ | 57/64 [08:15<00:46,  6.70s/it] 91%|█████████ | 58/64 [08:22<00:40,  6.69s/it] 92%|█████████▏| 59/64 [08:31<00:37,  7.44s/it] 94%|█████████▍| 60/64 [08:40<00:31,  7.98s/it]                                                94%|█████████▍| 60/64 [08:40<00:31,  7.98s/it] 95%|█████████▌| 61/64 [08:50<00:24,  8.33s/it] 97%|█████████▋| 62/64 [08:59<00:17,  8.64s/it] 98%|█████████▊| 63/64 [09:05<00:07,  7.75s/it]100%|██████████| 64/64 [09:06<00:00,  5.73s/it]{'loss': 6.7343, 'grad_norm': 6.588907718658447, 'learning_rate': 9.73984375e-06, 'epoch': 1.26}
+{'loss': 6.4975, 'grad_norm': 8.623351097106934, 'learning_rate': 5.99375e-06, 'epoch': 1.58}
+{'loss': 6.3529, 'grad_norm': 7.869455337524414, 'learning_rate': 2.24765625e-06, 'epoch': 1.9}
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+
+  0%|          | 0/100 [00:00<?, ?it/s][A
+  2%|▏         | 2/100 [00:00<00:07, 12.93it/s][A
+  4%|▍         | 4/100 [00:00<00:11,  8.65it/s][A
+  5%|▌         | 5/100 [00:01<00:38,  2.50it/s][A
+  6%|▌         | 6/100 [00:01<00:30,  3.07it/s][A
+  7%|▋         | 7/100 [00:01<00:24,  3.76it/s][A
+  8%|▊         | 8/100 [00:02<00:23,  3.99it/s][A
+  9%|▉         | 9/100 [00:03<00:46,  1.97it/s][A
+ 10%|█         | 10/100 [00:03<00:38,  2.36it/s][A
+ 11%|█         | 11/100 [00:04<00:51,  1.74it/s][A
+ 12%|█▏        | 12/100 [00:04<00:46,  1.91it/s][A
+ 13%|█▎        | 13/100 [00:04<00:39,  2.21it/s][A
+ 14%|█▍        | 14/100 [00:05<00:30,  2.81it/s][A
+ 15%|█▌        | 15/100 [00:06<00:51,  1.66it/s][A
+ 16%|█▌        | 16/100 [00:06<00:38,  2.17it/s][A
+ 17%|█▋        | 17/100 [00:06<00:30,  2.70it/s][A
+ 18%|█▊        | 18/100 [00:06<00:24,  3.39it/s][A
+ 19%|█▉        | 19/100 [00:08<00:58,  1.37it/s][A
+ 20%|██        | 20/100 [00:08<00:49,  1.62it/s][A
+ 21%|██        | 21/100 [00:09<00:42,  1.84it/s][A
+ 22%|██▏       | 22/100 [00:09<00:33,  2.34it/s][A
+ 23%|██▎       | 23/100 [00:10<00:40,  1.91it/s][A
+ 24%|██▍       | 24/100 [00:10<00:30,  2.46it/s][A
+ 25%|██▌       | 25/100 [00:10<00:24,  3.07it/s][A
+ 26%|██▌       | 26/100 [00:10<00:19,  3.72it/s][A
+ 27%|██▋       | 27/100 [00:12<00:56,  1.30it/s][A
+ 28%|██▊       | 28/100 [00:12<00:41,  1.72it/s][A
+ 29%|██▉       | 29/100 [00:12<00:35,  2.02it/s][A
+ 30%|███       | 30/100 [00:12<00:27,  2.57it/s][A
+ 31%|███       | 31/100 [00:14<00:45,  1.53it/s][A
+ 32%|███▏      | 32/100 [00:14<00:34,  1.99it/s][A
+ 33%|███▎      | 33/100 [00:14<00:32,  2.09it/s][A
+ 34%|███▍      | 34/100 [00:14<00:24,  2.66it/s][A
+ 35%|███▌      | 35/100 [00:15<00:29,  2.24it/s][A
+ 36%|███▌      | 36/100 [00:15<00:22,  2.86it/s][A
+ 37%|███▋      | 37/100 [00:15<00:17,  3.52it/s][A
+ 38%|███▊      | 38/100 [00:15<00:14,  4.23it/s][A
+ 39%|███▉      | 39/100 [00:18<00:50,  1.20it/s][A
+ 40%|████      | 40/100 [00:18<00:37,  1.60it/s][A
+ 41%|████      | 41/100 [00:18<00:31,  1.87it/s][A
+ 42%|████▏     | 42/100 [00:18<00:23,  2.43it/s][A
+ 43%|████▎     | 43/100 [00:19<00:33,  1.71it/s][A
+ 44%|████▍     | 44/100 [00:19<00:25,  2.20it/s][A
+ 45%|████▌     | 45/100 [00:20<00:19,  2.77it/s][A
+ 46%|████▌     | 46/100 [00:20<00:15,  3.39it/s][A
+ 47%|████▋     | 47/100 [00:21<00:28,  1.87it/s][A
+ 48%|████▊     | 48/100 [00:21<00:21,  2.40it/s][A
+ 49%|████▉     | 49/100 [00:21<00:20,  2.53it/s][A
+ 50%|█████     | 50/100 [00:22<00:19,  2.61it/s][A
+ 51%|█████     | 51/100 [00:22<00:24,  1.98it/s][A
+ 52%|█████▏    | 52/100 [00:23<00:19,  2.51it/s][A
+ 53%|█████▎    | 53/100 [00:23<00:20,  2.27it/s][A
+ 54%|█████▍    | 54/100 [00:23<00:16,  2.85it/s][A
+ 55%|█████▌    | 55/100 [00:24<00:22,  2.03it/s][A
+ 56%|█████▌    | 56/100 [00:24<00:20,  2.19it/s][A
+ 57%|█████▋    | 57/100 [00:25<00:15,  2.76it/s][A
+ 58%|█████▊    | 58/100 [00:25<00:12,  3.37it/s][A
+ 59%|█████▉    | 59/100 [00:26<00:21,  1.95it/s][A
+ 60%|██████    | 60/100 [00:26<00:16,  2.48it/s][A
+ 61%|██████    | 61/100 [00:26<00:16,  2.34it/s][A
+ 62%|██████▏   | 62/100 [00:27<00:12,  2.93it/s][A
+ 63%|██████▎   | 63/100 [00:27<00:15,  2.34it/s][A
+ 64%|██████▍   | 64/100 [00:27<00:12,  2.93it/s][A
+ 65%|██████▌   | 65/100 [00:27<00:09,  3.56it/s][A
+ 66%|██████▌   | 66/100 [00:28<00:08,  4.19it/s][A
+ 67%|██████▋   | 67/100 [00:29<00:16,  1.99it/s][A
+ 68%|██████▊   | 68/100 [00:29<00:14,  2.17it/s][A
+ 69%|██████▉   | 69/100 [00:30<00:22,  1.35it/s][A
+ 70%|███████   | 70/100 [00:31<00:16,  1.77it/s][A
+ 71%|███████   | 71/100 [00:31<00:18,  1.58it/s][A
+ 72%|███████▏  | 72/100 [00:32<00:13,  2.08it/s][A
+ 73%|███████▎  | 73/100 [00:32<00:16,  1.60it/s][A
+ 74%|███████▍  | 74/100 [00:33<00:12,  2.12it/s][A
+ 75%|███████▌  | 75/100 [00:33<00:09,  2.71it/s][A
+ 76%|███████▌  | 76/100 [00:33<00:07,  3.32it/s][A
+ 77%|███████▋  | 77/100 [00:34<00:14,  1.54it/s][A
+ 78%|███████▊  | 78/100 [00:34<00:10,  2.01it/s][A
+ 79%|███████▉  | 79/100 [00:35<00:08,  2.56it/s][A
+ 80%|████████  | 80/100 [00:35<00:06,  3.18it/s][A
+ 81%|████████  | 81/100 [00:36<00:10,  1.78it/s][A
+ 82%|████████▏ | 82/100 [00:36<00:07,  2.29it/s][A
+ 83%|████████▎ | 83/100 [00:36<00:05,  2.87it/s][A
+ 84%|████████▍ | 84/100 [00:36<00:04,  3.49it/s][A
+ 85%|████████▌ | 85/100 [00:38<00:10,  1.50it/s][A
+ 86%|████████▌ | 86/100 [00:38<00:07,  1.97it/s][A
+ 87%|████████▋ | 87/100 [00:38<00:05,  2.55it/s][A
+ 88%|████████▊ | 88/100 [00:38<00:03,  3.24it/s][A
+ 89%|████████▉ | 89/100 [00:39<00:05,  2.09it/s][A
+ 90%|█████████ | 90/100 [00:39<00:03,  2.67it/s][A
+ 91%|█████████ | 91/100 [00:41<00:07,  1.25it/s][A
+ 92%|█████████▏| 92/100 [00:41<00:04,  1.69it/s][A
+ 93%|█████████▎| 93/100 [00:41<00:03,  2.24it/s][A
+ 94%|█████████▍| 94/100 [00:42<00:02,  2.50it/s][A
+ 95%|█████████▌| 95/100 [00:42<00:01,  2.52it/s][A
+ 96%|█████████▌| 96/100 [00:42<00:01,  3.21it/s][A
+ 97%|█████████▋| 97/100 [00:42<00:00,  3.98it/s][A
+ 98%|█████████▊| 98/100 [00:42<00:00,  4.76it/s][A
+ 99%|█████████▉| 99/100 [00:43<00:00,  3.71it/s][A
+100%|██████████| 100/100 [00:43<00:00,  2.89it/s][A                                               
+                                                 [A100%|██████████| 64/64 [09:57<00:00,  5.73s/it]
+100%|██████████| 100/100 [00:46<00:00,  2.89it/s][A
+                                                 [A                                               100%|██████████| 64/64 [09:58<00:00,  5.73s/it]100%|██████████| 64/64 [09:58<00:00,  9.35s/it]
+⚠️ Metrics error: float division by zero
+{'eval_loss': 6.828125, 'eval_bleu': 0.0, 'eval_rouge1': 0.0, 'eval_rouge2': 0.0, 'eval_rougeL': 0.0, 'eval_meteor': 0.0, 'eval_runtime': 51.4612, 'eval_samples_per_second': 3.886, 'eval_steps_per_second': 1.943, 'epoch': 2.0}
+{'train_runtime': 598.7094, 'train_samples_per_second': 3.341, 'train_steps_per_second': 0.107, 'train_loss': 6.981536865234375, 'epoch': 2.0}
+
+============================================================
+✅ TRAINING COMPLETED
+============================================================
+Time: 0.17 hours
+Final loss: 6.9815
+✅ Model saved: ./florence2_quick_demo/final_model
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+huggingface/tokenizers: The current process just got forked, after parallelism has already been used. Disabling parallelism to avoid deadlocks...
+To disable this warning, you can either:
+	- Avoid using `tokenizers` before the fork if possible
+	- Explicitly set the environment variable TOKENIZERS_PARALLELISM=(true | false)
+/home/xingdi/.local/lib/python3.10/site-packages/torch/nn/parallel/_functions.py:71: UserWarning: Was asked to gather along dimension 0, but all input tensors were scalars; will instead unsqueeze and return a vector.
+  warnings.warn(
+  0%|          | 0/100 [00:00<?, ?it/s]  2%|▏         | 2/100 [00:00<00:07, 13.25it/s]  4%|▍         | 4/100 [00:01<00:39,  2.44it/s]  5%|▌         | 5/100 [00:01<00:31,  3.01it/s]  6%|▌         | 6/100 [00:01<00:25,  3.65it/s]  7%|▋         | 7/100 [00:01<00:21,  4.30it/s]  8%|▊         | 8/100 [00:03<00:46,  1.98it/s]  9%|▉         | 9/100 [00:03<00:36,  2.52it/s] 10%|█         | 10/100 [00:03<00:28,  3.13it/s] 11%|█         | 11/100 [00:04<00:39,  2.27it/s] 12%|█▏        | 12/100 [00:04<00:43,  2.00it/s] 13%|█▎        | 13/100 [00:04<00:34,  2.56it/s] 14%|█▍        | 14/100 [00:04<00:27,  3.16it/s] 15%|█▌        | 15/100 [00:05<00:42,  1.98it/s] 16%|█▌        | 16/100 [00:06<00:38,  2.20it/s] 17%|█▋        | 17/100 [00:06<00:29,  2.79it/s] 18%|█▊        | 18/100 [00:06<00:24,  3.40it/s] 19%|█▉        | 19/100 [00:07<00:34,  2.34it/s] 20%|██        | 20/100 [00:07<00:39,  2.03it/s] 21%|██        | 21/100 [00:08<00:37,  2.10it/s] 22%|██▏       | 22/100 [00:08<00:29,  2.67it/s] 23%|██▎       | 23/100 [00:08<00:29,  2.61it/s] 24%|██▍       | 24/100 [00:09<00:33,  2.25it/s] 25%|██▌       | 25/100 [00:09<00:26,  2.82it/s] 26%|██▌       | 26/100 [00:09<00:21,  3.42it/s] 27%|██▋       | 27/100 [00:10<00:31,  2.30it/s] 28%|██▊       | 28/100 [00:10<00:32,  2.23it/s] 29%|██▉       | 29/100 [00:11<00:31,  2.22it/s] 30%|███       | 30/100 [00:11<00:25,  2.78it/s] 31%|███       | 31/100 [00:12<00:29,  2.36it/s] 32%|███▏      | 32/100 [00:12<00:28,  2.38it/s] 33%|███▎      | 33/100 [00:12<00:27,  2.48it/s] 34%|███▍      | 34/100 [00:13<00:21,  3.11it/s] 35%|███▌      | 35/100 [00:13<00:28,  2.27it/s] 36%|███▌      | 36/100 [00:15<00:53,  1.20it/s] 37%|███▋      | 37/100 [00:16<00:59,  1.06it/s] 38%|███▊      | 38/100 [00:18<01:08,  1.11s/it] 39%|███▉      | 39/100 [00:18<00:49,  1.23it/s] 40%|████      | 40/100 [00:18<00:40,  1.49it/s] 41%|████      | 41/100 [00:19<00:36,  1.60it/s] 42%|████▏     | 42/100 [00:19<00:33,  1.74it/s] 43%|████▎     | 43/100 [00:20<00:29,  1.93it/s] 44%|████▍     | 44/100 [00:20<00:22,  2.47it/s] 45%|████▌     | 45/100 [00:20<00:23,  2.31it/s] 46%|████▌     | 46/100 [00:21<00:33,  1.63it/s] 47%|████▋     | 47/100 [00:23<00:46,  1.15it/s] 48%|████▊     | 48/100 [00:23<00:34,  1.53it/s] 49%|████▉     | 49/100 [00:25<00:54,  1.06s/it] 50%|█████     | 50/100 [00:25<00:39,  1.27it/s] 51%|█████     | 51/100 [00:26<00:38,  1.27it/s] 52%|█████▏    | 52/100 [00:26<00:28,  1.68it/s] 53%|█████▎    | 53/100 [00:26<00:24,  1.89it/s] 54%|█████▍    | 54/100 [00:27<00:20,  2.25it/s] 55%|█████▌    | 55/100 [00:28<00:32,  1.40it/s] 56%|█████▌    | 56/100 [00:28<00:23,  1.85it/s] 57%|█████▋    | 57/100 [00:28<00:18,  2.36it/s] 58%|█████▊    | 58/100 [00:28<00:14,  2.94it/s] 59%|█████▉    | 59/100 [00:29<00:20,  2.00it/s] 60%|██████    | 60/100 [00:29<00:15,  2.54it/s] 61%|██████    | 61/100 [00:30<00:22,  1.74it/s] 62%|██████▏   | 62/100 [00:30<00:16,  2.25it/s] 63%|██████▎   | 63/100 [00:31<00:14,  2.52it/s] 64%|██████▍   | 64/100 [00:31<00:12,  2.86it/s] 65%|██████▌   | 65/100 [00:31<00:09,  3.50it/s] 66%|██████▌   | 66/100 [00:31<00:08,  4.15it/s] 67%|██████▋   | 67/100 [00:33<00:18,  1.83it/s] 68%|██████▊   | 68/100 [00:33<00:13,  2.35it/s] 69%|██████▉   | 69/100 [00:34<00:25,  1.21it/s] 70%|███████   | 70/100 [00:36<00:30,  1.02s/it] 71%|███████   | 71/100 [00:37<00:30,  1.04s/it] 72%|███████▏  | 72/100 [00:37<00:21,  1.29it/s] 73%|███████▎  | 73/100 [00:38<00:17,  1.55it/s] 74%|███████▍  | 74/100 [00:38<00:12,  2.03it/s] 75%|███████▌  | 75/100 [00:39<00:16,  1.52it/s] 76%|███████▌  | 76/100 [00:39<00:12,  1.98it/s] 77%|███████▋  | 77/100 [00:39<00:09,  2.53it/s] 78%|███████▊  | 78/100 [00:39<00:07,  3.13it/s] 79%|███████▉  | 79/100 [00:40<00:11,  1.82it/s] 80%|████████  | 80/100 [00:40<00:08,  2.35it/s] 81%|████████  | 81/100 [00:42<00:12,  1.53it/s] 82%|████████▏ | 82/100 [00:43<00:16,  1.11it/s] 83%|████████▎ | 83/100 [00:44<00:18,  1.07s/it] 84%|████████▍ | 84/100 [00:45<00:12,  1.27it/s] 85%|████████▌ | 85/100 [00:45<00:09,  1.55it/s] 86%|████████▌ | 86/100 [00:45<00:06,  2.02it/s] 87%|████████▋ | 87/100 [00:46<00:09,  1.44it/s] 88%|████████▊ | 88/100 [00:46<00:06,  1.87it/s] 89%|████████▉ | 89/100 [00:47<00:04,  2.40it/s] 90%|█████████ | 90/100 [00:47<00:03,  2.99it/s] 91%|█████████ | 91/100 [00:48<00:06,  1.42it/s] 92%|█████████▏| 92/100 [00:48<00:04,  1.87it/s] 93%|█████████▎| 93/100 [00:49<00:02,  2.40it/s] 94%|█████████▍| 94/100 [00:49<00:02,  2.99it/s] 95%|█████████▌| 95/100 [00:50<00:03,  1.58it/s] 96%|█████████▌| 96/100 [00:50<00:02,  1.80it/s] 97%|█████████▋| 97/100 [00:51<00:01,  2.32it/s] 98%|█████████▊| 98/100 [00:51<00:00,  2.92it/s] 99%|█████████▉| 99/100 [00:51<00:00,  3.53it/s]100%|██████████| 100/100 [00:51<00:00,  3.54it/s]100%|██████████| 100/100 [00:55<00:00,  1.82it/s]
+⚠️ Metrics error: float division by zero
+
+============================================================
+FINAL METRICS
+============================================================
+  eval_loss: 7.5859
+  eval_bleu: 0.0000
+  eval_rouge1: 0.0000
+  eval_rouge2: 0.0000
+  eval_rougeL: 0.0000
+  eval_meteor: 0.0000
+  eval_runtime: 59.7904
+  eval_samples_per_second: 3.3450
+  eval_steps_per_second: 1.6730
+  epoch: 2.0000
+✅ Metrics saved: ./florence2_quick_demo/metrics.json
+✅ Predictions saved: ./florence2_quick_demo/predictions.jsonl
+============================================================
+Traceback (most recent call last):
+  File "/mnt/markwen/train_florence2_quick_demo.py", line 536, in <module>
+    log_print("="*60)
+  File "/mnt/markwen/train_florence2_quick_demo.py", line 71, in log_print
+    log_file.write(msg + '\n')
+ValueError: I/O operation on closed file.

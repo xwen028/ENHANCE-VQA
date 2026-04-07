@@ -1,0 +1,200 @@
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-top", "predicted_idx": 1, "true_idx": 4, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-top", "predicted_idx": 1, "true_idx": 4, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-top", "predicted_idx": 1, "true_idx": 4, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-top", "predicted_idx": 1, "true_idx": 4, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-top", "predicted_idx": 1, "true_idx": 4, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-top", "predicted_idx": 1, "true_idx": 4, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-top", "predicted_idx": 1, "true_idx": 4, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-top", "predicted_idx": 1, "true_idx": 6, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-top", "predicted_idx": 1, "true_idx": 4, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-top", "predicted_idx": 1, "true_idx": 6, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-top", "predicted_idx": 1, "true_idx": 4, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-top", "predicted_idx": 1, "true_idx": 4, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-top", "predicted_idx": 1, "true_idx": 6, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-top", "predicted_idx": 1, "true_idx": 4, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-top", "predicted_idx": 1, "true_idx": 6, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Tissue_Manipulation", "predicted_idx": 1, "true_idx": 2, "correct": false}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-top", "predicted_idx": 1, "true_idx": 4, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-top", "predicted_idx": 1, "true_idx": 6, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}
+{"question": "What is the state of monopolar_curved_scissors?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "Where is bipolar_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is prograsp_forceps located?", "true_answer": "left-bottom", "predicted_idx": 1, "true_idx": 3, "correct": false}
+{"question": "Where is monopolar_curved_scissors located?", "true_answer": "right-bottom", "predicted_idx": 1, "true_idx": 5, "correct": false}
+{"question": "What organ is being operated?", "true_answer": "kidney", "predicted_idx": 1, "true_idx": 0, "correct": false}
+{"question": "What is the state of bipolar_forceps?", "true_answer": "Idle", "predicted_idx": 1, "true_idx": 1, "correct": true}
+{"question": "What is the state of prograsp_forceps?", "true_answer": "Retraction", "predicted_idx": 1, "true_idx": 7, "correct": false}

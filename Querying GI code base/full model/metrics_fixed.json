@@ -1,0 +1,12 @@
+{
+  "exact_match_accuracy": 0.5495327102803739,
+  "exact_matches": 3234,
+  "total_samples": 5885,
+  "bleu": 0.361724876501705,
+  "rouge1": 0.648842669358562,
+  "rouge2": 0.08554355302018854,
+  "rougeL": 0.6434857213576772,
+  "meteor": 0.35166092094350737,
+  "method": "recomputed_from_training_predictions",
+  "timestamp": "2025-12-28 01:04:19"
+}

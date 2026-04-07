@@ -1,0 +1,35 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['early_stopping']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+======================================================================
+FLORENCE-2 VQA - WORKING EVALUATION
+======================================================================
+Start: 2025-12-28 00:51:07
+
+Device: NVIDIA L40S
+Method: Greedy (num_beams=1)
+
+Loading model...
+✓ Model loaded
+
+✓ Eval: 5,885 samples
+Estimated: ~49 min
+
+======================================================================
+GENERATING PREDICTIONS
+======================================================================
+Traceback (most recent call last):
+  File "/home/xingdi/florence2_training/evaluate_working.py", line 70, in <module>
+    gen_ids = model.generate(
+  File "/home/xingdi/.local/lib/python3.10/site-packages/peft/peft_model.py", line 2048, in generate
+    outputs = self.base_model.generate(*args, **kwargs)
+  File "/home/xingdi/.cache/huggingface/modules/transformers_modules/microsoft/Florence_hyphen_2_hyphen_base/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac/modeling_florence2.py", line 2795, in generate
+    return self.language_model.generate(
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/transformers/generation/utils.py", line 2564, in generate
+    result = decoding_method(
+  File "/home/xingdi/.local/lib/python3.10/site-packages/transformers/generation/utils.py", line 2781, in _sample
+    model_inputs = self.prepare_inputs_for_generation(input_ids, **model_kwargs)
+  File "/home/xingdi/.cache/huggingface/modules/transformers_modules/microsoft/Florence_hyphen_2_hyphen_base/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac/modeling_florence2.py", line 2197, in prepare_inputs_for_generation
+    past_length = past_key_values[0][0].shape[2]
+AttributeError: 'NoneType' object has no attribute 'shape'

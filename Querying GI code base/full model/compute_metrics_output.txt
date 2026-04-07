@@ -1,0 +1,37 @@
+[nltk_data] Downloading package wordnet to /home/xingdi/nltk_data...
+[nltk_data]   Package wordnet is already up-to-date!
+[nltk_data] Downloading package punkt_tab to /home/xingdi/nltk_data...
+[nltk_data]   Package punkt_tab is already up-to-date!
+[nltk_data] Downloading package omw-1.4 to /home/xingdi/nltk_data...
+[nltk_data]   Package omw-1.4 is already up-to-date!
+======================================================================
+COMPUTING METRICS ON EXISTING PREDICTIONS
+======================================================================
+Reading: ./florence2_full_training/predictions.jsonl
+
+Total: 5,885 predictions
+
+Loading metrics...
+✓ Loaded
+
+Exact Match: 0.5495 (3234/5885)
+
+Computing BLEU...
+✓ BLEU: 0.3617
+Computing ROUGE...
+✓ ROUGE-1: 0.6488
+✓ ROUGE-2: 0.0855
+✓ ROUGE-L: 0.6435
+Computing METEOR...
+✓ METEOR: 0.3517
+
+======================================================================
+FINAL RESULTS
+======================================================================
+Exact Match: 0.5495 (3234/5885)
+BLEU:        0.3617 (paper: 0.2100)
+ROUGE-L:     0.6435 (paper: 0.8600)
+METEOR:      0.3517 (paper: 0.4800)
+
+✓ Saved: ./florence2_full_training/metrics_fixed.json
+======================================================================

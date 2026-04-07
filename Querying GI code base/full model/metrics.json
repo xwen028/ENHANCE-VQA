@@ -1,0 +1,12 @@
+{
+  "eval_loss": 0.47900390625,
+  "eval_bleu": 0.0,
+  "eval_rouge1": 0.0,
+  "eval_rouge2": 0.0,
+  "eval_rougeL": 0.0,
+  "eval_meteor": 0.0,
+  "eval_runtime": 1621.2497,
+  "eval_samples_per_second": 3.63,
+  "eval_steps_per_second": 1.815,
+  "epoch": 5.0
+}

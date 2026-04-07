@@ -1,0 +1,91 @@
+{"question": "Is there abnormality in the nasopharynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the base of tongue?", "true_answer": "yes", "predicted_answer": "no", "qa_type": "presence", "correct": false}
+{"question": "What type of lesion is present in the base of tongue?", "true_answer": "growth", "predicted_answer": "FOL", "qa_type": "pathology", "correct": false}
+{"question": "Is there abnormality in the valleculae?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the pharynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the pyriform fossa?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the larynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the epiglottis?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the ae fold?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the arytenoid region?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the vestibule?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the vocal cords?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the vocal cord movement?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the subglottis?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "What was the indication for the procedure?", "true_answer": "mmn", "predicted_answer": "FOL", "qa_type": "context", "correct": false}
+{"question": "What medication was used during the procedure?", "true_answer": "10% lidocain spary", "predicted_answer": "FOL", "qa_type": "context", "correct": false}
+{"question": "What type of procedure was performed?", "true_answer": "FOL", "predicted_answer": "FOL", "qa_type": "context", "correct": true}
+{"question": "Is there abnormality in the nasopharynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the base of tongue?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the valleculae?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the pharynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the pyriform fossa?", "true_answer": "yes", "predicted_answer": "no", "qa_type": "presence", "correct": false}
+{"question": "Which side is affected in the pyriform fossa?", "true_answer": "bilateral", "predicted_answer": "FOL", "qa_type": "localization", "correct": false}
+{"question": "What is the specific location of the abnormality?", "true_answer": "pyriform fossa", "predicted_answer": "FOL", "qa_type": "localization", "correct": false}
+{"question": "What type of lesion is present in the pyriform fossa?", "true_answer": "exophytic", "predicted_answer": "FOL", "qa_type": "pathology", "correct": false}
+{"question": "Is there abnormality in the larynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the epiglottis?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the ae fold?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the arytenoid region?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the vestibule?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the vocal cords?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the vocal cord movement?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the subglottis?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "What was the indication for the procedure?", "true_answer": "ca oropharynx", "predicted_answer": "FOL", "qa_type": "context", "correct": false}
+{"question": "What medication was used during the procedure?", "true_answer": "10% lidocaine spary", "predicted_answer": "FOL", "qa_type": "context", "correct": false}
+{"question": "What type of procedure was performed?", "true_answer": "FOL", "predicted_answer": "FOL", "qa_type": "context", "correct": true}
+{"question": "Is there abnormality in the nasopharynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the base of tongue?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the valleculae?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the pharynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the pyriform fossa?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the larynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the epiglottis?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the ae fold?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the arytenoid region?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the vestibule?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the vocal cords?", "true_answer": "yes", "predicted_answer": "no", "qa_type": "presence", "correct": false}
+{"question": "Which side is affected in the vocal cords?", "true_answer": "left", "predicted_answer": "FOL", "qa_type": "localization", "correct": false}
+{"question": "What is the specific location of the abnormality?", "true_answer": "vocal cord", "predicted_answer": "FOL", "qa_type": "localization", "correct": false}
+{"question": "What type of lesion is present in the vocal cords?", "true_answer": "ulcerative lesion", "predicted_answer": "FOL", "qa_type": "pathology", "correct": false}
+{"question": "Is there abnormality in the vocal cord movement?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the subglottis?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "What was the indication for the procedure?", "true_answer": "vocal cord growth", "predicted_answer": "FOL", "qa_type": "context", "correct": false}
+{"question": "What medication was used during the procedure?", "true_answer": "10% lidocain spary", "predicted_answer": "FOL", "qa_type": "context", "correct": false}
+{"question": "What type of procedure was performed?", "true_answer": "FOL", "predicted_answer": "FOL", "qa_type": "context", "correct": true}
+{"question": "Is there abnormality in the nasopharynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the base of tongue?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the valleculae?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the pharynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the pyriform fossa?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the larynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the epiglottis?", "true_answer": "yes", "predicted_answer": "no", "qa_type": "presence", "correct": false}
+{"question": "Which side is affected in the epiglottis?", "true_answer": "left", "predicted_answer": "no", "qa_type": "localization", "correct": false}
+{"question": "What is the specific location of the abnormality?", "true_answer": "vocal cord", "predicted_answer": "FOL", "qa_type": "localization", "correct": false}
+{"question": "Is there abnormality in the ae fold?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the arytenoid region?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the vestibule?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the vocal cords?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the vocal cord movement?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the subglottis?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "What was the indication for the procedure?", "true_answer": "ca epiglottis[left]", "predicted_answer": "FOL", "qa_type": "context", "correct": false}
+{"question": "What medication was used during the procedure?", "true_answer": "10% lidocain spary", "predicted_answer": "FOL", "qa_type": "context", "correct": false}
+{"question": "What type of procedure was performed?", "true_answer": "FOL", "predicted_answer": "FOL", "qa_type": "context", "correct": true}
+{"question": "Is there abnormality in the nasopharynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the base of tongue?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the valleculae?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the pharynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the pyriform fossa?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the larynx?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the epiglottis?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the ae fold?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the arytenoid region?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the vestibule?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the vocal cords?", "true_answer": "yes", "predicted_answer": "no", "qa_type": "presence", "correct": false}
+{"question": "Which side is affected in the vocal cords?", "true_answer": "left", "predicted_answer": "FOL", "qa_type": "localization", "correct": false}
+{"question": "What is the specific location of the abnormality?", "true_answer": "vocal cord", "predicted_answer": "FOL", "qa_type": "localization", "correct": false}
+{"question": "Is there abnormality in the vocal cord movement?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "Is there abnormality in the subglottis?", "true_answer": "no", "predicted_answer": "no", "qa_type": "presence", "correct": true}
+{"question": "What was the indication for the procedure?", "true_answer": "voice change", "predicted_answer": "FOL", "qa_type": "context", "correct": false}
+{"question": "What medication was used during the procedure?", "true_answer": "10% lidocain spary", "predicted_answer": "FOL", "qa_type": "context", "correct": false}
+{"question": "What type of procedure was performed?", "true_answer": "FOL", "predicted_answer": "FOL", "qa_type": "context", "correct": true}

@@ -1,0 +1,72 @@
+{
+  "config": {
+    "data_root": "/mnt/markwen/EndoVis-18-VQA",
+    "output_dir": "/mnt/markwen/quick_baseline_output",
+    "max_train_samples": 500,
+    "max_val_samples": 200,
+    "num_epochs": 5,
+    "batch_size": 16,
+    "learning_rate": 1e-05,
+    "weight_decay": 0.01,
+    "seed": 42,
+    "vision_dim": 768,
+    "gpt2_model": "gpt2",
+    "max_question_length": 25,
+    "num_classes": 18,
+    "image_size": 224,
+    "device": "cuda"
+  },
+  "best_val_acc": 0.25,
+  "epoch_results": [
+    {
+      "epoch": 1,
+      "train_loss": 2.1219133734703064,
+      "train_acc": 0.134,
+      "val_loss": 2.2805472704080434,
+      "val_acc": 0.06,
+      "val_precision": 0.011029411764705883,
+      "val_recall": 0.125,
+      "val_f1": 0.02027027027027027
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.02649799734354,
+      "train_acc": 0.166,
+      "val_loss": 2.163422336945167,
+      "val_acc": 0.25,
+      "val_precision": 0.044326241134751775,
+      "val_recall": 0.125,
+      "val_f1": 0.06544502617801047
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.9706344939768314,
+      "train_acc": 0.194,
+      "val_loss": 2.2319576556865988,
+      "val_acc": 0.25,
+      "val_precision": 0.03125,
+      "val_recall": 0.125,
+      "val_f1": 0.05
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.9572488106787205,
+      "train_acc": 0.156,
+      "val_loss": 2.3525841511212864,
+      "val_acc": 0.105,
+      "val_precision": 0.013125,
+      "val_recall": 0.125,
+      "val_f1": 0.023755656108597284
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.9592778570950031,
+      "train_acc": 0.17,
+      "val_loss": 2.316798989589398,
+      "val_acc": 0.105,
+      "val_precision": 0.013125,
+      "val_recall": 0.125,
+      "val_f1": 0.023755656108597284
+    }
+  ]
+}

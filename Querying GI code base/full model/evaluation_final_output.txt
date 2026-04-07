@@ -1,0 +1,34 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+======================================================================
+FLORENCE-2 VQA - FINAL EVALUATION
+======================================================================
+Start: 2025-12-28 00:47:47
+
+Device: NVIDIA L40S
+Processing: 1 sample at a time (stable)
+
+Loading model...
+✓ Model loaded
+
+✓ Eval: 5,885 samples
+Estimated time: ~49 minutes
+
+======================================================================
+GENERATING PREDICTIONS
+======================================================================
+Traceback (most recent call last):
+  File "/home/xingdi/florence2_training/evaluate_final.py", line 71, in <module>
+    gen_ids = model.generate(**inputs, max_new_tokens=100, do_sample=False)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/peft/peft_model.py", line 2048, in generate
+    outputs = self.base_model.generate(*args, **kwargs)
+  File "/home/xingdi/.cache/huggingface/modules/transformers_modules/microsoft/Florence_hyphen_2_hyphen_base/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac/modeling_florence2.py", line 2795, in generate
+    return self.language_model.generate(
+  File "/home/xingdi/.local/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/transformers/generation/utils.py", line 2564, in generate
+    result = decoding_method(
+  File "/home/xingdi/.local/lib/python3.10/site-packages/transformers/generation/utils.py", line 3263, in _beam_search
+    model_inputs = self.prepare_inputs_for_generation(flat_running_sequences, **model_kwargs)
+  File "/home/xingdi/.cache/huggingface/modules/transformers_modules/microsoft/Florence_hyphen_2_hyphen_base/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac/modeling_florence2.py", line 2197, in prepare_inputs_for_generation
+    past_length = past_key_values[0][0].shape[2]
+AttributeError: 'NoneType' object has no attribute 'shape'

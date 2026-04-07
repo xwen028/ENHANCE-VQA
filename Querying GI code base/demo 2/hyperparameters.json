@@ -1,0 +1,20 @@
+{
+  "model": "microsoft/Florence-2-base",
+  "subset_train": 1000,
+  "subset_val": 200,
+  "num_epochs": 2,
+  "learning_rate": 2.3975e-05,
+  "batch_size_per_device": 2,
+  "gradient_accumulation_steps": 8,
+  "effective_batch_size": 16,
+  "weight_decay": 0.071,
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05478,
+  "lora_target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "seed": 42,
+  "fp16": true
+}

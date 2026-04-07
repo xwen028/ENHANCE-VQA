@@ -1,0 +1,152 @@
+{
+  "_comment": "Example batch response for patient DUKE_0028. Ground truth: Label=1 (referral), laryngomalacia=1, all others=0.",
+  "patient_id": "DUKE_0028",
+  "video_id": "8028",
+  "model_id": "florence2-lora-r16-duke-epoch3",
+  "answers": [
+    {
+      "patient_id": "DUKE_0028",
+      "video_id": "8028",
+      "qid": "Q01",
+      "question_text": "Is referral to a specialist recommended for this patient?",
+      "answer": "Referral recommended",
+      "answer_label": "Abnormal",
+      "confidence": 0.84,
+      "supporting_frame_ids": ["f0022", "f0061", "f0088"],
+      "reasoning": "Supraglottic collapse is visible during inspiratory phases, indicating laryngomalacia requiring specialist evaluation.",
+      "latency_ms": 312
+    },
+    {
+      "patient_id": "DUKE_0028",
+      "video_id": "8028",
+      "qid": "Q02",
+      "question_text": "Is vocal cord movement normal?",
+      "answer": "Normal movement",
+      "answer_label": "Normal",
+      "confidence": 0.91,
+      "supporting_frame_ids": ["f0022", "f0047", "f0074"],
+      "reasoning": "Bilateral vocal cord abduction and adduction appear symmetrical and complete across phonatory and respiratory cycles.",
+      "latency_ms": 298
+    },
+    {
+      "patient_id": "DUKE_0028",
+      "video_id": "8028",
+      "qid": "Q03",
+      "question_text": "Do the vocal cords close completely during phonation?",
+      "answer": "Complete closure",
+      "answer_label": "Normal",
+      "confidence": 0.88,
+      "supporting_frame_ids": ["f0035", "f0061"],
+      "reasoning": "No persistent glottic gap is observed during phonation phases; closure appears complete.",
+      "latency_ms": 305
+    },
+    {
+      "patient_id": "DUKE_0028",
+      "video_id": "8028",
+      "qid": "Q04",
+      "question_text": "Is vocal cord movement symmetrical?",
+      "answer": "Symmetric",
+      "answer_label": "Normal",
+      "confidence": 0.89,
+      "supporting_frame_ids": ["f0022", "f0047", "f0074"],
+      "reasoning": "Left and right vocal folds show comparable amplitude and timing of movement throughout the recording.",
+      "latency_ms": 289
+    },
+    {
+      "patient_id": "DUKE_0028",
+      "video_id": "8028",
+      "qid": "Q05",
+      "question_text": "Is there supraglottic collapse during inspiration?",
+      "answer": "Collapse present (laryngomalacia)",
+      "answer_label": "Abnormal",
+      "confidence": 0.79,
+      "supporting_frame_ids": ["f0010", "f0061", "f0088"],
+      "reasoning": "Inward prolapse of the aryepiglottic folds is visible during inspiratory phases, consistent with laryngomalacia.",
+      "latency_ms": 334
+    },
+    {
+      "patient_id": "DUKE_0028",
+      "video_id": "8028",
+      "qid": "Q06",
+      "question_text": "Are secretions pooling or clearing?",
+      "answer": "No secretions visible",
+      "answer_label": "Normal",
+      "confidence": 0.82,
+      "supporting_frame_ids": ["f0035", "f0074"],
+      "reasoning": "No accumulation of mucus or fluid is visible in the piriform sinuses or on the vocal fold surfaces.",
+      "latency_ms": 278
+    },
+    {
+      "patient_id": "DUKE_0028",
+      "video_id": "8028",
+      "qid": "Q07",
+      "question_text": "Is leukoplakia present?",
+      "answer": "Not present",
+      "answer_label": "Normal",
+      "confidence": 0.93,
+      "supporting_frame_ids": ["f0035", "f0061"],
+      "reasoning": "No white or pale plaques are observed on the vocal fold mucosa.",
+      "latency_ms": 271
+    },
+    {
+      "patient_id": "DUKE_0028",
+      "video_id": "8028",
+      "qid": "Q08",
+      "question_text": "Are vocal granulomas present?",
+      "answer": "Not present",
+      "answer_label": "Normal",
+      "confidence": 0.95,
+      "supporting_frame_ids": ["f0047", "f0074"],
+      "reasoning": "The posterior glottis and arytenoid processes appear clear with no granulomatous lesions visible.",
+      "latency_ms": 263
+    },
+    {
+      "patient_id": "DUKE_0028",
+      "video_id": "8028",
+      "qid": "Q09",
+      "question_text": "Is there a subglottic mass?",
+      "answer": "Not present",
+      "answer_label": "Normal",
+      "confidence": 0.90,
+      "supporting_frame_ids": ["f0047"],
+      "reasoning": "The subglottic space appears patent with no visible mass or narrowing below the vocal folds.",
+      "latency_ms": 259
+    },
+    {
+      "patient_id": "DUKE_0028",
+      "video_id": "8028",
+      "qid": "Q10",
+      "question_text": "Is there supraglottic oedema?",
+      "answer": "Not present",
+      "answer_label": "Normal",
+      "confidence": 0.87,
+      "supporting_frame_ids": ["f0010", "f0088"],
+      "reasoning": "The epiglottis and aryepiglottic folds appear of normal calibre without diffuse swelling.",
+      "latency_ms": 281
+    },
+    {
+      "patient_id": "DUKE_0028",
+      "video_id": "8028",
+      "qid": "Q11",
+      "question_text": "Is blood visible in the larynx?",
+      "answer": "Not present",
+      "answer_label": "Normal",
+      "confidence": 0.97,
+      "supporting_frame_ids": ["f0010", "f0035", "f0074"],
+      "reasoning": "No haemorrhage or blood staining is visible on the laryngeal mucosa.",
+      "latency_ms": 255
+    },
+    {
+      "patient_id": "DUKE_0028",
+      "video_id": "8028",
+      "qid": "Q12",
+      "question_text": "What is the clinical severity grade?",
+      "answer": "Grade 2 (moderate)",
+      "answer_label": "Abnormal",
+      "confidence": 0.72,
+      "supporting_frame_ids": ["f0010", "f0061", "f0088"],
+      "reasoning": "Laryngomalacia with supraglottic collapse is identified; vocal cord function and mucosal integrity are otherwise preserved.",
+      "latency_ms": 341
+    }
+  ]
+}

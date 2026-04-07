@@ -1,0 +1,221 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENHANCE VQA Question Templates",
+  "description": "Twelve fixed closed-world question templates for laryngoscopy VQA. Each template maps to one or more binary columns in duke_labels_full.csv and has a fixed, exhaustive set of answer options. All models must restrict output to these options via prompting.",
+  "version": "1.0.0",
+  "templates": [
+    {
+      "qid": "Q01",
+      "category": "clinical_decision",
+      "temporal": false,
+      "question": "Is referral to a specialist recommended for this patient?",
+      "answer_options": ["Referral recommended", "No referral required", "Uncertain"],
+      "label_map": {
+        "Referral recommended": "Abnormal",
+        "No referral required": "Normal",
+        "Uncertain": "Uncertain"
+      },
+      "ground_truth_column": "Label",
+      "ground_truth_encoding": {"1": "Referral recommended", "0": "No referral required"},
+      "clinical_rationale": "Primary screening decision. Corresponds to the binary Label field (0=normal, 1=refer). Should be answerable from holistic assessment of all keyframes.",
+      "prompt_hint": "Based on the overall laryngoscopic appearance, assess whether the findings warrant specialist referral."
+    },
+    {
+      "qid": "Q02",
+      "category": "vocal_cord_movement",
+      "temporal": true,
+      "question": "Is vocal cord movement normal?",
+      "answer_options": ["Normal movement", "Immobile", "Paresis (reduced movement)", "Uncertain"],
+      "label_map": {
+        "Normal movement": "Normal",
+        "Immobile": "Abnormal",
+        "Paresis (reduced movement)": "Abnormal",
+        "Uncertain": "Uncertain"
+      },
+      "ground_truth_column": ["vocal_fold_immobile", "paresis"],
+      "ground_truth_encoding": {
+        "immobile=1, paresis=0": "Immobile",
+        "immobile=0, paresis=1": "Paresis (reduced movement)",
+        "immobile=0, paresis=0": "Normal movement"
+      },
+      "clinical_rationale": "Temporal question requiring movement assessment across frames. Combines vocal_fold_immobile and paresis columns. Immobility indicates complete paralysis; paresis indicates partial weakness.",
+      "prompt_hint": "Assess bilateral vocal cord abduction and adduction across the video sequence."
+    },
+    {
+      "qid": "Q03",
+      "category": "glottic_closure",
+      "temporal": true,
+      "question": "Do the vocal cords close completely during phonation?",
+      "answer_options": ["Complete closure", "Incomplete closure (glottic insufficiency)", "Uncertain"],
+      "label_map": {
+        "Complete closure": "Normal",
+        "Incomplete closure (glottic insufficiency)": "Abnormal",
+        "Uncertain": "Uncertain"
+      },
+      "ground_truth_column": "glottic_insufficiency",
+      "ground_truth_encoding": {"1": "Incomplete closure (glottic insufficiency)", "0": "Complete closure"},
+      "clinical_rationale": "Temporal question. Glottic insufficiency presents as a persistent gap during phonation phases. Requires frames captured at maximum adduction.",
+      "prompt_hint": "Identify frames showing maximum glottic adduction and assess whether a gap persists between the vocal folds."
+    },
+    {
+      "qid": "Q04",
+      "category": "vocal_cord_movement",
+      "temporal": true,
+      "question": "Is vocal cord movement symmetrical?",
+      "answer_options": ["Symmetric", "Asymmetric", "Uncertain"],
+      "label_map": {
+        "Symmetric": "Normal",
+        "Asymmetric": "Abnormal",
+        "Uncertain": "Uncertain"
+      },
+      "ground_truth_column": ["vocal_fold_immobile", "paresis"],
+      "ground_truth_encoding": {
+        "immobile=1 or paresis=1": "Asymmetric",
+        "immobile=0, paresis=0": "Symmetric"
+      },
+      "clinical_rationale": "Derived temporal question. Asymmetry correlates with unilateral paralysis or paresis. Complements Q02 with laterality focus.",
+      "prompt_hint": "Compare amplitude and timing of movement between the left and right vocal folds across the video sequence."
+    },
+    {
+      "qid": "Q05",
+      "category": "supraglottic",
+      "temporal": true,
+      "question": "Is there supraglottic collapse during inspiration?",
+      "answer_options": ["Collapse present (laryngomalacia)", "No collapse observed", "Uncertain"],
+      "label_map": {
+        "Collapse present (laryngomalacia)": "Abnormal",
+        "No collapse observed": "Normal",
+        "Uncertain": "Uncertain"
+      },
+      "ground_truth_column": "laryngomalacia",
+      "ground_truth_encoding": {"1": "Collapse present (laryngomalacia)", "0": "No collapse observed"},
+      "clinical_rationale": "Temporal question. Laryngomalacia manifests as dynamic inward collapse of supraglottic structures during inspiratory phase. Particularly relevant in paediatric cases.",
+      "prompt_hint": "Focus on inspiratory phases and assess whether the epiglottis or aryepiglottic folds prolapse into the airway."
+    },
+    {
+      "qid": "Q06",
+      "category": "secretions",
+      "temporal": true,
+      "question": "Are secretions pooling or clearing?",
+      "answer_options": ["Clearing", "Pooling", "No secretions visible", "Uncertain"],
+      "label_map": {
+        "Clearing": "Normal",
+        "Pooling": "Abnormal",
+        "No secretions visible": "Normal",
+        "Uncertain": "Uncertain"
+      },
+      "ground_truth_column": "secretions",
+      "ground_truth_encoding": {"1": "Pooling", "0": "No secretions visible"},
+      "clinical_rationale": "Pooling secretions indicate dysphagia or impaired laryngeal sensation. The Remarks field may specify clearing vs pooling when secretions=1.",
+      "prompt_hint": "Look for accumulation of mucus or fluid in the piriform sinuses, postcricoid region, or on the vocal folds."
+    },
+    {
+      "qid": "Q07",
+      "category": "lesion",
+      "temporal": false,
+      "question": "Is leukoplakia present?",
+      "answer_options": ["Present", "Not present", "Uncertain"],
+      "label_map": {
+        "Present": "Abnormal",
+        "Not present": "Normal",
+        "Uncertain": "Uncertain"
+      },
+      "ground_truth_column": "leukoplakia",
+      "ground_truth_encoding": {"1": "Present", "0": "Not present"},
+      "clinical_rationale": "Static finding. White patch on laryngeal mucosa. High clinical relevance as a pre-malignant lesion. Should be detectable in any representative keyframe.",
+      "prompt_hint": "Identify any white or pale plaques on the vocal folds or surrounding laryngeal mucosa."
+    },
+    {
+      "qid": "Q08",
+      "category": "lesion",
+      "temporal": false,
+      "question": "Are vocal granulomas present?",
+      "answer_options": ["Present", "Not present", "Uncertain"],
+      "label_map": {
+        "Present": "Abnormal",
+        "Not present": "Normal",
+        "Uncertain": "Uncertain"
+      },
+      "ground_truth_column": "vocal_granulomas",
+      "ground_truth_encoding": {"1": "Present", "0": "Not present"},
+      "clinical_rationale": "Static finding. Granulomas typically appear as fleshy protrusions on the posterior vocal processes. Common sequela of intubation trauma or GORD.",
+      "prompt_hint": "Inspect the posterior glottis and arytenoid processes for any granulomatous tissue."
+    },
+    {
+      "qid": "Q09",
+      "category": "lesion",
+      "temporal": false,
+      "question": "Is there a subglottic mass?",
+      "answer_options": ["Present", "Not present", "Uncertain"],
+      "label_map": {
+        "Present": "Abnormal",
+        "Not present": "Normal",
+        "Uncertain": "Uncertain"
+      },
+      "ground_truth_column": "subglottic_mass",
+      "ground_truth_encoding": {"1": "Present", "0": "Not present"},
+      "clinical_rationale": "Static finding. Subglottic masses narrow the airway below the vocal folds and may not be visible without adequate inferior angulation of the scope.",
+      "prompt_hint": "Look for any tissue mass or narrowing in the subglottic space visible below the level of the vocal folds."
+    },
+    {
+      "qid": "Q10",
+      "category": "supraglottic",
+      "temporal": false,
+      "question": "Is there supraglottic oedema?",
+      "answer_options": ["Present", "Not present", "Uncertain"],
+      "label_map": {
+        "Present": "Abnormal",
+        "Not present": "Normal",
+        "Uncertain": "Uncertain"
+      },
+      "ground_truth_column": "supraglottic edema",
+      "ground_truth_encoding": {"1": "Present", "0": "Not present"},
+      "clinical_rationale": "Static finding. Supraglottic oedema presents as diffuse swelling of the epiglottis, aryepiglottic folds, or arytenoids. May indicate allergic reaction, infection, or radiation sequelae.",
+      "prompt_hint": "Assess the supraglottic structures for signs of swelling, erythema, or loss of normal contour."
+    },
+    {
+      "qid": "Q11",
+      "category": "clinical_decision",
+      "temporal": false,
+      "question": "Is blood visible in the larynx?",
+      "answer_options": ["Present", "Not present", "Uncertain"],
+      "label_map": {
+        "Present": "Abnormal",
+        "Not present": "Normal",
+        "Uncertain": "Uncertain"
+      },
+      "ground_truth_column": "blood",
+      "ground_truth_encoding": {"1": "Present", "0": "Not present"},
+      "clinical_rationale": "Static finding. Active bleeding or haemorrhage visible on laryngeal mucosa or vocal folds. May indicate recent trauma, biopsy site, or vascular lesion.",
+      "prompt_hint": "Look for any red or dark staining on the laryngeal mucosa or within the airway lumen."
+    },
+    {
+      "qid": "Q12",
+      "category": "clinical_decision",
+      "temporal": false,
+      "question": "What is the clinical severity grade?",
+      "answer_options": ["Grade 1 (mild)", "Grade 2 (moderate)", "Grade 3 (severe)", "Uncertain"],
+      "label_map": {
+        "Grade 1 (mild)": "Normal",
+        "Grade 2 (moderate)": "Abnormal",
+        "Grade 3 (severe)": "Abnormal",
+        "Uncertain": "Uncertain"
+      },
+      "ground_truth_column": "Grade",
+      "ground_truth_encoding": {
+        "Grade 1": "Grade 1 (mild)",
+        "Grade 2": "Grade 2 (moderate)",
+        "Grade 3": "Grade 3 (severe)"
+      },
+      "clinical_rationale": "Overall severity grading. Encompasses all findings to assign a holistic clinical grade. Directly supports triage and referral pathway decisions.",
+      "prompt_hint": "Based on all visible findings, assign an overall severity grade reflecting the degree of laryngeal pathology."
+    }
+  ],
+  "metadata": {
+    "temporal_question_ids": ["Q02", "Q03", "Q04", "Q05", "Q06"],
+    "static_question_ids": ["Q01", "Q07", "Q08", "Q09", "Q10", "Q11", "Q12"],
+    "answer_label_vocab": ["Normal", "Abnormal", "Uncertain"],
+    "dataset": "Duke Health Laryngoscopy",
+    "total_templates": 12
+  }
+}

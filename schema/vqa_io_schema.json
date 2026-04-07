@@ -1,0 +1,212 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ENHANCE VQA Module — Input/Output Schema",
+  "description": "Defines the request and response contracts for the standalone VQA module. The module accepts keyframes (and optionally ROI crops and classifier scores) and returns a structured, closed-world answer for a single question template.",
+  "version": "1.0.0",
+
+  "definitions": {
+
+    "Keyframe": {
+      "type": "object",
+      "description": "A single extracted frame supplied to the VQA module.",
+      "required": ["frame_id", "frame_path"],
+      "additionalProperties": false,
+      "properties": {
+        "frame_id": {
+          "type": "string",
+          "description": "Unique identifier for this frame within the video (e.g. 'f0042')."
+        },
+        "frame_path": {
+          "type": "string",
+          "description": "Absolute or relative path to the PNG/JPEG frame on disk."
+        },
+        "timestamp_sec": {
+          "type": "number",
+          "description": "Timestamp of this frame within the source video, in seconds. Optional but recommended."
+        },
+        "extraction_method": {
+          "type": "string",
+          "enum": ["i_frame", "uniform", "adaptive", "dense"],
+          "description": "Frame extraction strategy used. Optional metadata."
+        }
+      }
+    },
+
+    "ROICrop": {
+      "type": "object",
+      "description": "An optional region-of-interest crop derived from the classifier or annotation pipeline.",
+      "required": ["frame_id", "crop_path", "region_label"],
+      "additionalProperties": false,
+      "properties": {
+        "frame_id": {
+          "type": "string",
+          "description": "ID of the parent keyframe this crop is derived from."
+        },
+        "crop_path": {
+          "type": "string",
+          "description": "Path to the cropped region image on disk."
+        },
+        "region_label": {
+          "type": "string",
+          "description": "Anatomical label for this region (e.g. 'glottis', 'supraglottis', 'subglottis', 'vocal_fold_left', 'vocal_fold_right')."
+        },
+        "bbox_xyxy": {
+          "type": "array",
+          "items": {"type": "integer"},
+          "minItems": 4,
+          "maxItems": 4,
+          "description": "Bounding box in [x_min, y_min, x_max, y_max] pixel coordinates relative to the parent frame."
+        }
+      }
+    },
+
+    "ClassifierScores": {
+      "type": "object",
+      "description": "Optional binary classification scores from the upstream two-stream video classifier, one entry per clinical attribute. Values are probabilities in [0, 1].",
+      "additionalProperties": false,
+      "properties": {
+        "vocal_fold_immobile":  {"type": "number", "minimum": 0, "maximum": 1},
+        "glottic_insufficiency": {"type": "number", "minimum": 0, "maximum": 1},
+        "blood":                {"type": "number", "minimum": 0, "maximum": 1},
+        "vocal_granulomas":     {"type": "number", "minimum": 0, "maximum": 1},
+        "subglottic_mass":      {"type": "number", "minimum": 0, "maximum": 1},
+        "arytenoid":            {"type": "number", "minimum": 0, "maximum": 1},
+        "hyoid_bone":           {"type": "number", "minimum": 0, "maximum": 1},
+        "secretions":           {"type": "number", "minimum": 0, "maximum": 1},
+        "laryngomalacia":       {"type": "number", "minimum": 0, "maximum": 1},
+        "supraglottic_mass":    {"type": "number", "minimum": 0, "maximum": 1},
+        "leukoplakia":          {"type": "number", "minimum": 0, "maximum": 1},
+        "supraglottic_edema":   {"type": "number", "minimum": 0, "maximum": 1},
+        "paresis":              {"type": "number", "minimum": 0, "maximum": 1},
+        "other_abnormalities":  {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    },
+
+    "VQARequest": {
+      "type": "object",
+      "description": "A single inference request to the VQA module for one patient/video and one question template.",
+      "required": ["patient_id", "video_id", "qid", "keyframes"],
+      "additionalProperties": false,
+      "properties": {
+        "patient_id": {
+          "type": "string",
+          "description": "De-identified patient identifier (e.g. 'DUKE_0028')."
+        },
+        "video_id": {
+          "type": "string",
+          "description": "Video file identifier, matching the File Name column in duke_labels_full.csv (e.g. '8028')."
+        },
+        "qid": {
+          "type": "string",
+          "pattern": "^Q(0[1-9]|1[0-2])$",
+          "description": "Question template ID from question_templates.json (Q01–Q12)."
+        },
+        "keyframes": {
+          "type": "array",
+          "description": "Ordered list of keyframes supplied to the model. Minimum 1, recommended 4–16.",
+          "minItems": 1,
+          "maxItems": 32,
+          "items": {"$ref": "#/definitions/Keyframe"}
+        },
+        "roi_crops": {
+          "type": "array",
+          "description": "Optional ROI crops from the classifier pipeline. Provide when anatomical localisation is available.",
+          "items": {"$ref": "#/definitions/ROICrop"}
+        },
+        "classifier_scores": {
+          "$ref": "#/definitions/ClassifierScores",
+          "description": "Optional upstream classifier probabilities. Included in the prompt context when provided."
+        }
+      }
+    },
+
+    "VQAResponse": {
+      "type": "object",
+      "description": "Structured answer produced by the VQA module for a single request.",
+      "required": [
+        "patient_id", "video_id", "qid", "question_text",
+        "answer", "answer_label", "confidence", "supporting_frame_ids"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "patient_id":    {"type": "string"},
+        "video_id":      {"type": "string"},
+        "qid":           {"type": "string", "pattern": "^Q(0[1-9]|1[0-2])$"},
+        "question_text": {
+          "type": "string",
+          "description": "Full question string, copied from the matching template."
+        },
+        "answer": {
+          "type": "string",
+          "description": "The selected answer, which must be one of the answer_options defined in the question template."
+        },
+        "answer_label": {
+          "type": "string",
+          "enum": ["Normal", "Abnormal", "Uncertain"],
+          "description": "Coarse label derived from the answer via the template's label_map. Used for binary accuracy metrics."
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Model confidence in the selected answer. Derive from softmax probability over answer options when possible; otherwise set to 0.5 for Uncertain outputs."
+        },
+        "supporting_frame_ids": {
+          "type": "array",
+          "items": {"type": "string"},
+          "description": "IDs of keyframes the model identified as most relevant to the answer. At least one required; at most all supplied keyframes."
+        },
+        "reasoning": {
+          "type": "string",
+          "maxLength": 300,
+          "description": "One to two sentence clinical justification generated by the model. Must not introduce clinical terminology beyond what is observable in the keyframes."
+        },
+        "model_id": {
+          "type": "string",
+          "description": "Identifier of the VLM and checkpoint used to produce this response (e.g. 'florence2-lora-r16-epoch3')."
+        },
+        "latency_ms": {
+          "type": "integer",
+          "description": "Wall-clock inference time in milliseconds. Optional, for performance logging."
+        }
+      }
+    }
+
+  },
+
+  "request": {"$ref": "#/definitions/VQARequest"},
+  "response": {"$ref": "#/definitions/VQAResponse"},
+
+  "batch_request": {
+    "type": "object",
+    "description": "Batch endpoint: one patient/video, multiple question templates answered in a single call.",
+    "required": ["patient_id", "video_id", "qids", "keyframes"],
+    "properties": {
+      "patient_id": {"type": "string"},
+      "video_id":   {"type": "string"},
+      "qids": {
+        "type": "array",
+        "items": {"type": "string", "pattern": "^Q(0[1-9]|1[0-2])$"},
+        "minItems": 1,
+        "maxItems": 12,
+        "description": "List of question template IDs to answer in one call."
+      },
+      "keyframes":         {"type": "array", "items": {"$ref": "#/definitions/Keyframe"}},
+      "roi_crops":         {"type": "array", "items": {"$ref": "#/definitions/ROICrop"}},
+      "classifier_scores": {"$ref": "#/definitions/ClassifierScores"}
+    }
+  },
+
+  "batch_response": {
+    "type": "object",
+    "required": ["patient_id", "video_id", "answers"],
+    "properties": {
+      "patient_id": {"type": "string"},
+      "video_id":   {"type": "string"},
+      "answers": {
+        "type": "array",
+        "items": {"$ref": "#/definitions/VQAResponse"}
+      }
+    }
+  }
+}

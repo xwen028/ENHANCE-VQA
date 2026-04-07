@@ -1,0 +1,500 @@
+Sample 1
+Q: Are there any green or black box artifacts visible, and how many distinct findings are present?
+GT: No green or black box artifacts identified, with two separate findings noted.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 2
+Q: Are there any instruments present in the image, and what procedure is the image associated with?
+GT: No foreign bodies identified, consistent with gastroscopy findings
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 3
+Q: Are there any abnormalities visible in the image, and if so, where are they located in relation to the anatomical landmarks?
+GT: multiple inflammatory changes observed in central and upper regions with involvement of lateral quadrants
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 4
+Q: Are there any green or black box artifacts present, and what is the nature of any polyps observed?
+GT: No evidence of green or black box artifacts detected, and no polyps identified.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 5
+Q: What procedure is represented in this image?
+GT: evidence of colonoscopic examination
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 6
+Q: Where are the abnormalities located in the image and are there any anatomical landmarks present?
+GT: No anatomical landmarks are visible, and abnormalities are distributed across multiple regions including center, upper, lower, and lateral areas.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 7
+Q: What color is the abnormality and where is it located in the image?
+GT: Red and pink lesions are observed in the central and lower-left regions of the image.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 8
+Q: Are there any green or black box artifacts present, and where is the instrument located within the image?
+GT: No green or black box artifacts observed; instrument located in multiple regions including center, center-left, lower-center, lower-left, upper-center, and upper-left
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 9
+Q: What is the size of any polyp, what procedure was used to obtain the image, and how many findings are present?
+GT: No polyp is visible, the image is from a colonoscopy, and a single finding is noted.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 10
+Q: Have all polyps been removed, how many instruments are in the image, and are there any anatomical landmarks visible?
+GT: No polyps remain, no instruments are present, and the z-line is visible.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 11
+Q: How many instruments are visible in the image and where are the areas of abnormality located?
+GT: No instruments are present; abnormalities are scattered across multiple regions including center, upper, and lower quadrants.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 12
+Q: How many findings are present and have all polyps been removed?
+GT: One abnormal finding noted, no polyps detected.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 13
+Q: Have all polyps been completely excised and is there any text visible?
+GT: Residual polyps noted, and text is present
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 14
+Q: Which anatomical landmark is visible in the image?
+GT: No anatomical landmark identified
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 15
+Q: Where in the image are the abnormalities located, is there a green/black box artefact, and how many findings are present?
+GT: Abnormalities are scattered across multiple regions including central and upper areas, no green/black box artefact is present, and there is a single finding observed.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 16
+Q: In the image, is there any instrument visible, are there any green or black box artefacts, and how many distinct findings can be identified?
+GT: No instruments are visible, no green or black box artefacts are present, and two distinct findings are identified.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 17
+Q: Which anatomical structures are visible in the image and is there any instrumentation present?
+GT: No instrumentation observed within the gastrointestinal tract.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 18
+Q: Where is the instrument located in the image and what are the colors of the abnormality?
+GT: No instrument is visualized in the gastrointestinal tract, and multiple colored lesions are present.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 19
+Q: What color and location are the abnormalities, and what is the nature of the findings in the image?
+GT: Abnormalities are observed in multiple locations including central, upper, and lower regions, presenting in various colors such as pink, red, white, and grey, with evidence of oesophagitis present.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 20
+Q: Is there any text visible and is there a polyp present?
+GT: No text observed and no polyp identified
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 21
+Q: Are there any medical instruments visible in the image?
+GT: No foreign bodies or instruments identified
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 22
+Q: What type of polyp is present, where is the anatomical landmark, and is there a green/black box artefact?
+GT: No polyps observed, no anatomical landmarks identified, and no green or black box artefacts present.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 23
+Q: How many polyps are present in the image and are there any instruments visible?
+GT: No polyps identified, and no instruments observed.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 24
+Q: What type of polyp is observed in the colon?
+GT: evidence of paris-type polyp
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 25
+Q: Which anatomical landmarks are visible in the image?
+GT: No identifiable anatomical landmarks present
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 26
+Q: What procedure is depicted, how many instruments are visible, and where are they located in the image?
+GT: The image shows a colonoscopy with a single instrument located in the central and lower regions.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 27
+Q: Which anatomical landmarks and instruments are visible in the image, and are there any remaining polyps?
+GT: No anatomical landmarks or instruments are visible, and polyp removal is not indicated.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 28
+Q: What is the color of the abnormality, are there any polyps present, and have all polyps been removed?
+GT: No polyps are visible, with pink, red, and white abnormalities noted.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 29
+Q: In which areas of the image is the abnormality located?
+GT: abnormalities scattered across multiple regions
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 30
+Q: Which anatomical landmarks can be identified in the image?
+GT: No anatomical landmarks detected
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 31
+Q: Are there any instruments present, how many findings are visible, and where are the abnormalities located in the image?
+GT: No instruments are present, one finding is visible, and the abnormality is distributed across multiple regions including center, center-left, center-right, lower-center, lower-left, lower-right, upper-center, upper-left, and upper-right.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 32
+Q: Which procedure is depicted in the image?
+GT: evidence of colonoscopic examination
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 33
+Q: Is there any remaining polyp present?
+GT: No residual polyps identified
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 34
+Q: Is there any residual polyp material visible and how many instruments are present in the image?
+GT: No residual polyps identified, one instrument observed
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 35
+Q: What procedure was performed, what colors are associated with the abnormality, and how many findings are visible in the image?
+GT: The image is from a colonoscopy showing red and pink lesions with a single abnormal finding.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 36
+Q: Is there evidence of residual polyps following previous procedures?
+GT: No residual polyps identified
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 37
+Q: Is there any text visible and what type of procedure was performed?
+GT: Text is present and the image is from a colonoscopy procedure.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 38
+Q: How many findings are present, what colors are the abnormalities, and is there a green or black box artefact?
+GT: Two distinct findings are present, showing pink, red, and white abnormalities, with no green or black box artefact observed.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 39
+Q: Are there any polyps present and is there an instrument visible in the image?
+GT: No polyps identified, no instrument visible
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 40
+Q: Which area of the image shows the anatomical landmark?
+GT: visible in the center-left and upper-left regions
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 41
+Q: What procedure was performed and how many abnormalities were identified in the image?
+GT: Evidence of a colonoscopy with a single abnormal finding.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 42
+Q: Are there any instruments present, are there any abnormalities visible, and is the removal of polyps relevant in this image?
+GT: No instruments are visible, evidence of oesophagitis is present, and polyp removal is not relevant.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 43
+Q: Is there any remaining polyp tissue present?
+GT: No residual polyp tissue observed
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 44
+Q: Is there any evidence of a polyp present?
+GT: No visible polyp identified
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 45
+Q: How many abnormalities are visible and what is the status of the polyp?
+GT: Two distinct findings noted, no polyp observed
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 46
+Q: Are there any instruments visible, what is the number of findings, and is there an identifiable anatomical landmark in the image?
+GT: No instruments are present, one abnormal finding is noted, and no identifiable anatomical landmark is visible.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 47
+Q: Are there any polyps present, what is their size, and where is the anatomical landmark located?
+GT: No polyps identified, no anatomical landmark visible
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 48
+Q: Is there any text visible, where are the abnormalities located, and where is the anatomical landmark found?
+GT: No text is present, abnormalities are scattered across multiple regions, and no anatomical landmark is identified.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 49
+Q: How many instruments are present, are all polyps removed, and what type of procedure is depicted in the image?
+GT: One instrument is present, no polyps are noted, and the image is from a colonoscopy procedure.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 50
+Q: How many abnormalities are seen and what procedure was performed?
+GT: One abnormal finding identified during colonoscopy
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 51
+Q: How many surgical instruments are visible in the image?
+GT: one surgical instrument present
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 52
+Q: Are there any green or black box artifacts present, and what are the colors of the observed abnormalities?
+GT: No green or black box artifacts detected, with abnormalities exhibiting pink, red, and white hues
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 53
+Q: Is there any visible instrument in the image?
+GT: No instrumentation observed
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 54
+Q: In which regions of the image is the instrument located and is there any visible text?
+GT: Instrument seen in central and upper regions, text present in image
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 55
+Q: Are there any abnormalities in the image? What type of procedure is the image taken from?
+GT: Presence of a colonic polyp noted during colonoscopy
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 56
+Q: Are there any instruments visible in the image and how many abnormalities are present?
+GT: No foreign instruments observed, one abnormal finding noted
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 57
+Q: Which area of the image contains the anatomical landmark?
+GT: located in central and upper-central regions
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 58
+Q: How many polyps are present in the image, are there any instruments, and how many instruments are visible?
+GT: No polyps are observed, and no instruments are visible in the image.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 59
+Q: How many findings are present, is there any text, and are there any green or black box artefacts?
+GT: Two distinct abnormalities identified with no text or artefacts present.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 60
+Q: What type of polyp is observed in the gastrointestinal tract?
+GT: polyp consistent with paris iia classification
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 61
+Q: Is there any remaining polyp tissue present?
+GT: No residual polyp tissue detected
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 62
+Q: Is there a green/black box artefact, what type of procedure was performed, and where is the anatomical landmark located?
+GT: No artefacts noted, image from colonoscopy, no identifiable anatomical landmarks present
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 63
+Q: Is there evidence of remaining polyps?
+GT: No residual polyps identified
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 64
+Q: Which anatomical landmark is visible in the image, and how many instruments are present?
+GT: No anatomical landmarks are identified, and no instruments are visible.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 65
+Q: Are there any anatomical landmarks visible in the image and is there evidence of polyp removal?
+GT: Z-line is visible and no residual polyps are present.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 66
+Q: Where is the instrument located in the image, how many findings are visible, and is there a green or black box artefact present?
+GT: Instrument is positioned in the central and upper regions, one abnormal finding is present, and no green or black box artefact is observed.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 67
+Q: How many abnormalities are visible?
+GT: one abnormal finding present
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 68
+Q: Are there any instruments present, is there a polyp, and what is its size?
+GT: No instruments are visible, no polyps are present, and no abnormalities are noted.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 69
+Q: How many instruments are visible, which anatomical landmarks are present, and what colors are associated with any abnormalities in the image?
+GT: No instruments are visible, the z-line is present, and multiple colors including pink, red, and white are observed.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 70
+Q: Where is the abnormality located in the image?
+GT: scattered across central and upper regions
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 71
+Q: Are there any surgical instruments visible and is polyp removal documented?
+GT: No surgical instruments are present and polyp removal is not indicated.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 72
+Q: Where in the image is the abnormality located, what colors are observed, and how many polyps are present?
+GT: Abnormalities are scattered across multiple regions with pink, red, and white coloration, and no polyps are identified.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 73
+Q: Is there any textual content present?
+GT: textual elements observed
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 74
+Q: How many surgical instruments are visible in the image?
+GT: No surgical instruments visualized
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 75
+Q: How many polyps are visible in the image?
+GT: one polyp detected
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 76
+Q: What colors are the abnormalities, how many polyps are present, and is there any text visible in the image?
+GT: Multiple abnormalities show pink, red, and white discoloration with no polyps identified and no text present.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 77
+Q: Where in the image are the abnormalities located and what type of procedure was performed?
+GT: Abnormalities are distributed across multiple regions including central and lower areas, and the image is from a gastroscopy.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 78
+Q: Are there any instruments or anatomical landmarks visible in the image?
+GT: No visible instruments or anatomical landmarks noted.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 79
+Q: Where in the image is the instrument and what type of procedure is the image taken from?
+GT: No instrument is visible in the image and the image is from a gastroscopy procedure.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 80
+Q: Is there any remaining polyp tissue observed?
+GT: No evidence of residual polyps
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 81
+Q: How many polyps are visible in the image?
+GT: single polyp identified
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 82
+Q: Where in the image are any instruments located, how many polyps are visible, and are there any instruments present?
+GT: No instruments are visible in the image and no polyps are present.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 83
+Q: Which anatomical landmarks are visible in the image?
+GT: No anatomical landmarks identified
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 84
+Q: Where in the gastrointestinal tract and what type of procedure is depicted in the image?
+GT: abnormalities noted in multiple quadrants during gastroscopy
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 85
+Q: Is there any textual information visible? Are there any medical instruments present in the image?
+GT: Text is visible and a tube is present in the field of view
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 86
+Q: Are there any green or black box artifacts present, and how many instruments are visible in the image?
+GT: No green or black box artifacts observed, and one instrument visible
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 87
+Q: In which region of the image is no instrument visible, what procedure was performed, and what type of polyp is observed?
+GT: No instrument is visible in the examined area, the image is from a colonoscopy, and no polyp is present.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 88
+Q: Is there a green/black box artefact and are there any abnormalities present in the image?
+GT: No evidence of green or black box artefacts detected, but signs of ulcerative colitis are present.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 89
+Q: What type of polyp is observed in the colon?
+GT: adenomatous polyp detected
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 90
+Q: Is there any abnormality visible in the image?
+GT: no significant findings noted
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 91
+Q: Where is the instrument located, are there any green/black box artefacts, and is there any text visible in the image?
+GT: No instrument is visible, no green or black box artefacts are present, and text is evident.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 92
+Q: How many instruments are visible, is there a green/black box artifact, and what procedure is being performed?
+GT: One instrument is present without any green or black box artifacts, and the procedure appears to be a colonoscopy.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 93
+Q: Are there any anatomical landmarks visible in the image and if so, where are they located?
+GT: No anatomical landmarks are identifiable in the image
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 94
+Q: What is the size of the polyp and where is the abnormality located in the image?
+GT: Polyps measuring 11 to 20 millimeters and 5 to 10 millimeters are observed, with abnormalities distributed across the central, center-right, lower-center, lower-right, and upper-center regions.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 95
+Q: How many abnormalities are present, is there any instrumentation visible, and what type of endoscopic procedure was performed?
+GT: Two distinct findings are present, no instruments are visualized, and the image is from a gastroscopic examination.
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 96
+Q: Are there any abnormalities or polyps present in the image?
+GT: No polyps identified, no significant abnormalities noted
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 97
+Q: What type, size, and number of findings are present in the gastrointestinal image?
+GT: No polyp detected with a single finding observed
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 98
+Q: Are there any remaining polyps and is there text present in the image?
+GT: No residual polyps identified, text is present
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 99
+Q: What are the colors of the abnormal areas observed?
+GT: pink and red discoloration noted
+Pred: [ERROR]
+--------------------------------------------------------------------------------
+Sample 100
+Q: Is there any text visible, are there any instruments present, and are there any abnormalities such as polyps in the gastrointestinal image?
+GT: No text is visible, no instruments are present, and a single polyp is identified.
+Pred: [ERROR]
+--------------------------------------------------------------------------------

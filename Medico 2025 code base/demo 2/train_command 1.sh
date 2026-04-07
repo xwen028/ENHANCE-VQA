@@ -1,0 +1,3 @@
+#!/bin/bash
+
+swift sft --model_type paligemma --model google/paligemma-3b-pt-224 --dataset data_quick/train.jsonl --val_dataset data_quick/eval.jsonl --sft_type lora --lora_rank 8 --lora_alpha 16 --lora_dropout 0.05 --lora_target_modules all-linear --quantization_bit 4 --bnb_4bit_quant_type nf4 --num_train_epochs 1 --per_device_train_batch_size 2 --per_device_eval_batch_size 4 --gradient_accumulation_steps 2 --learning_rate 2e-05 --weight_decay 0.01 --warmup_ratio 0.1 --max_length 256 --gradient_checkpointing true --freeze_vit true --eval_strategy epoch --logging_steps 10 --save_strategy epoch --save_total_limit 1 --output_dir medico_quick_run --seed 42 --report_to none

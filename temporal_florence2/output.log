@@ -1,0 +1,148 @@
+
+======================================================================
+Temporal Florence-2 Training
+Run: baseline_final_20260107
+======================================================================
+
+Loading processor...
+Creating dataloaders...
+TRAIN split: 420 Q&A pairs from 105 videos
+VAL split: 108 Q&A pairs from 27 videos
+Creating model...
+Loading Florence-2 base model: microsoft/Florence-2-base
+`torch_dtype` is deprecated! Use `dtype` instead!
+The following generation flags are not valid and may be ignored: ['output_hidden_states']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+Vision encoder frozen ✓
+Mean pooling aggregation (no additional parameters)
+
+============================================================
+Model Configuration:
+  Base model: microsoft/Florence-2-base
+  Aggregation: mean
+  LoRA rank: 16, alpha: 32
+  Total parameters: 233,183,488
+  Trainable parameters: 1,769,472 (0.76%)
+============================================================
+
+
+Trainer initialized:
+  Training samples: 420
+  Validation samples: 108
+  Training steps per epoch: 210
+  Total training steps: 1050
+  Warmup steps: 105
+
+
+======================================================================
+STARTING TRAINING
+======================================================================
+Epoch 1/5 [Train]: 100%|███████████████████████████████████████████████████████████████████████| 210/210 [01:04<00:00,  3.24it/s, loss=0.5774, lr=1.78e-05]
+Epoch 1/5 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████| 54/54 [00:16<00:00,  3.25it/s, loss=0.4976]
+
+
+======================================================================
+Epoch 1/5 Summary:
+  Train Loss: 3.4754
+  Val Loss: 0.7078
+  Exact Match Accuracy: 42.59%
+
+  Per-Category Accuracy:
+    vocal_cord_movement      : 96.30% (26/27)
+    glottic_closure          : 74.07% (20/27)
+    laryngomalacia           : 0.00% (0/27)
+    secretions               : 0.00% (0/27)
+======================================================================
+
+Model saved to /home/xingdi/temporal_florence2/outputs/checkpoints/latest
+✓ Checkpoint saved: /home/xingdi/temporal_florence2/outputs/checkpoints/latest
+Model saved to /home/xingdi/temporal_florence2/outputs/checkpoints/best
+✓ Best checkpoint saved: /home/xingdi/temporal_florence2/outputs/checkpoints/best
+Model saved to /home/xingdi/temporal_florence2/outputs/checkpoints/epoch_1
+✓ Epoch checkpoint saved: /home/xingdi/temporal_florence2/outputs/checkpoints/epoch_1
+Epoch 2/5 [Train]: 100%|███████████████████████████████████████████████████████████████████████| 210/210 [01:02<00:00,  3.37it/s, loss=0.0465, lr=1.33e-05]
+Epoch 2/5 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████| 54/54 [00:16<00:00,  3.34it/s, loss=0.4781]
+
+======================================================================
+Epoch 2/5 Summary:
+  Train Loss: 0.4743
+  Val Loss: 0.3655
+  Exact Match Accuracy: 76.85%
+
+  Per-Category Accuracy:
+    vocal_cord_movement      : 96.30% (26/27)
+    glottic_closure          : 88.89% (24/27)
+    laryngomalacia           : 44.44% (12/27)
+    secretions               : 77.78% (21/27)
+======================================================================
+
+Model saved to /home/xingdi/temporal_florence2/outputs/checkpoints/latest
+✓ Checkpoint saved: /home/xingdi/temporal_florence2/outputs/checkpoints/latest
+Model saved to /home/xingdi/temporal_florence2/outputs/checkpoints/best
+✓ Best checkpoint saved: /home/xingdi/temporal_florence2/outputs/checkpoints/best
+Model saved to /home/xingdi/temporal_florence2/outputs/checkpoints/epoch_2
+✓ Epoch checkpoint saved: /home/xingdi/temporal_florence2/outputs/checkpoints/epoch_2
+Epoch 3/5 [Train]: 100%|███████████████████████████████████████████████████████████████████████| 210/210 [01:00<00:00,  3.45it/s, loss=1.4220, lr=8.89e-06]
+Epoch 3/5 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████| 54/54 [00:15<00:00,  3.40it/s, loss=0.9441]
+
+======================================================================
+Epoch 3/5 Summary:
+  Train Loss: 0.2690
+  Val Loss: 0.4604
+  Exact Match Accuracy: 83.33%
+
+  Per-Category Accuracy:
+    vocal_cord_movement      : 96.30% (26/27)
+    glottic_closure          : 88.89% (24/27)
+    laryngomalacia           : 70.37% (19/27)
+    secretions               : 77.78% (21/27)
+======================================================================
+
+Model saved to /home/xingdi/temporal_florence2/outputs/checkpoints/latest
+✓ Checkpoint saved: /home/xingdi/temporal_florence2/outputs/checkpoints/latest
+Model saved to /home/xingdi/temporal_florence2/outputs/checkpoints/epoch_3
+✓ Epoch checkpoint saved: /home/xingdi/temporal_florence2/outputs/checkpoints/epoch_3
+Epoch 4/5 [Train]: 100%|███████████████████████████████████████████████████████████████████████| 210/210 [01:00<00:00,  3.49it/s, loss=1.1323, lr=4.44e-06]
+Epoch 4/5 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████| 54/54 [00:16<00:00,  3.32it/s, loss=1.0074]
+
+======================================================================
+Epoch 4/5 Summary:
+  Train Loss: 0.2559
+  Val Loss: 0.4819
+  Exact Match Accuracy: 83.33%
+
+  Per-Category Accuracy:
+    vocal_cord_movement      : 96.30% (26/27)
+    glottic_closure          : 88.89% (24/27)
+    laryngomalacia           : 70.37% (19/27)
+    secretions               : 77.78% (21/27)
+======================================================================
+
+Model saved to /home/xingdi/temporal_florence2/outputs/checkpoints/latest
+✓ Checkpoint saved: /home/xingdi/temporal_florence2/outputs/checkpoints/latest
+Model saved to /home/xingdi/temporal_florence2/outputs/checkpoints/epoch_4
+✓ Epoch checkpoint saved: /home/xingdi/temporal_florence2/outputs/checkpoints/epoch_4
+Epoch 5/5 [Train]: 100%|███████████████████████████████████████████████████████████████████████| 210/210 [01:00<00:00,  3.48it/s, loss=0.0036, lr=0.00e+00]
+Epoch 5/5 [Val]: 100%|████████████████████████████████████████████████████████████████████████████████████████| 54/54 [00:15<00:00,  3.43it/s, loss=0.8676]
+
+======================================================================
+Epoch 5/5 Summary:
+  Train Loss: 0.2740
+  Val Loss: 0.4599
+  Exact Match Accuracy: 83.33%
+
+  Per-Category Accuracy:
+    vocal_cord_movement      : 96.30% (26/27)
+    glottic_closure          : 88.89% (24/27)
+    laryngomalacia           : 70.37% (19/27)
+    secretions               : 77.78% (21/27)
+======================================================================
+
+Model saved to /home/xingdi/temporal_florence2/outputs/checkpoints/latest
+✓ Checkpoint saved: /home/xingdi/temporal_florence2/outputs/checkpoints/latest
+Model saved to /home/xingdi/temporal_florence2/outputs/checkpoints/epoch_5
+✓ Epoch checkpoint saved: /home/xingdi/temporal_florence2/outputs/checkpoints/epoch_5
+
+======================================================================
+TRAINING COMPLETE
+  Best validation loss: 0.3655
+======================================================================

@@ -1,0 +1,981 @@
+{
+  "accuracy": 0.48201438848920863,
+  "precision": 0.4141382546137003,
+  "recall": 0.48201438848920863,
+  "f1": 0.3210921458911303,
+  "predictions": [
+    {
+      "video_id": "0151",
+      "question": "Is there evidence of blood?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0117",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0047",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0176",
+      "question": "Is there evidence of blood?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0172",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0023",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0161",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0194",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0206",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0188",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "Yes",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0128",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "Yes",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0209",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0076",
+      "question": "Is there evidence of blood?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0025",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0117",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0066",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0213",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0109",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Clearing",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0116",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0217",
+      "question": "Is there evidence of blood?",
+      "true_answer": "Yes",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0036",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0074",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0042",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0130",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0056",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0024",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0194",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0145",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0157",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0166",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0171",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0058",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Pooling",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0225",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0153",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0142",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0144",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Clearing",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0208",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0138",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0180",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0144",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0187",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0187",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0224",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Clearing",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0177",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Clearing",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0186",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Pooling",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0151",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "Yes",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0136",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0053",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "Yes",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0146",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0085",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0138",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "Yes",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0012",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0190",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "Yes",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0161",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0105",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0060",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0209",
+      "question": "Is there evidence of blood?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0028",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0202",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0060",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0081",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Pooling",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0158",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0051",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0161",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0030",
+      "question": "Is there evidence of blood?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0071",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0165",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "Yes",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0150",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0095",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0225",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Clearing",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0060",
+      "question": "Is there evidence of blood?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0031",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0161",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0178",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Clearing",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0037",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0218",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0090",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0209",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0198",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0136",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0199",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0223",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0109",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0177",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0023",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0220",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0030",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0195",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0178",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0060",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0207",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0060",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0133",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "Yes, normal movement",
+      "correct": true
+    },
+    {
+      "video_id": "0149",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0167",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0135",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0213",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "Yes",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0131",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "Yes",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0030",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0066",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0213",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0060",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0201",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "Yes",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0153",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0182",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0047",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0214",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0187",
+      "question": "Is there evidence of blood?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0130",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0198",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Pooling",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0149",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0209",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0176",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0188",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0024",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0031",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0157",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0214",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0124",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Clearing",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0116",
+      "question": "Is there evidence of blood?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0124",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0204",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Clearing",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0097",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0183",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0088",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Clearing",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0187",
+      "question": "Are secretions pooling or clearing?",
+      "true_answer": "Clearing",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0221",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0166",
+      "question": "Is there evidence of blood?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0192",
+      "question": "Is there evidence of blood?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0107",
+      "question": "Is there supraglottic collapse during inspiration?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0094",
+      "question": "Is there evidence of vocal granulomas?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0042",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0138",
+      "question": "Is vocal cord movement normal?",
+      "true_answer": "Yes, normal movement",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0080",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "Yes, complete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0105",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "No, incomplete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0186",
+      "question": "Is there evidence of blood?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0201",
+      "question": "Is there a subglottic mass present?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    },
+    {
+      "video_id": "0125",
+      "question": "Do vocal cords close completely during phonation?",
+      "true_answer": "No, incomplete closure",
+      "pred_answer": "No",
+      "correct": false
+    },
+    {
+      "video_id": "0097",
+      "question": "Is there evidence of blood?",
+      "true_answer": "No",
+      "pred_answer": "No",
+      "correct": true
+    }
+  ]
+}

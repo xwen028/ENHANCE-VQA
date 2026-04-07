@@ -1,0 +1,140 @@
+video_id,question,true_answer,pred_answer,correct
+0151,Is there evidence of blood?,No,No,True
+0117,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0047,Is there a subglottic mass present?,No,No,True
+0176,Is there evidence of blood?,No,No,True
+0172,Is there a subglottic mass present?,No,No,True
+0023,Is there a subglottic mass present?,No,No,True
+0161,Is there supraglottic collapse during inspiration?,No,No,True
+0194,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0206,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0188,Is there evidence of vocal granulomas?,Yes,No,False
+0128,Is there supraglottic collapse during inspiration?,Yes,No,False
+0209,Is there a subglottic mass present?,No,No,True
+0076,Is there evidence of blood?,No,No,True
+0025,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0117,Is there evidence of vocal granulomas?,No,No,True
+0066,Is there a subglottic mass present?,No,No,True
+0213,Is there supraglottic collapse during inspiration?,No,No,True
+0109,Are secretions pooling or clearing?,Clearing,No,False
+0116,Is there supraglottic collapse during inspiration?,No,No,True
+0217,Is there evidence of blood?,Yes,No,False
+0036,Is there supraglottic collapse during inspiration?,No,No,True
+0074,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0042,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0130,Is there supraglottic collapse during inspiration?,No,No,True
+0056,Is there evidence of vocal granulomas?,No,No,True
+0024,Is there supraglottic collapse during inspiration?,No,No,True
+0194,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0145,Is there evidence of vocal granulomas?,No,No,True
+0157,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0166,Is there a subglottic mass present?,No,No,True
+0171,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0058,Are secretions pooling or clearing?,Pooling,No,False
+0225,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0153,Is there a subglottic mass present?,No,No,True
+0142,Is there evidence of vocal granulomas?,No,No,True
+0144,Are secretions pooling or clearing?,Clearing,No,False
+0208,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0138,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0180,Is there a subglottic mass present?,No,No,True
+0144,Is there evidence of vocal granulomas?,No,No,True
+0187,Is there a subglottic mass present?,No,No,True
+0187,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0224,Are secretions pooling or clearing?,Clearing,No,False
+0177,Are secretions pooling or clearing?,Clearing,No,False
+0186,Are secretions pooling or clearing?,Pooling,No,False
+0151,Is there evidence of vocal granulomas?,Yes,No,False
+0136,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0053,Is there supraglottic collapse during inspiration?,Yes,No,False
+0146,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0085,Is there supraglottic collapse during inspiration?,No,No,True
+0138,Is there supraglottic collapse during inspiration?,Yes,No,False
+0012,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0190,Is there supraglottic collapse during inspiration?,Yes,No,False
+0161,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0105,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0060,Is there evidence of vocal granulomas?,No,No,True
+0209,Is there evidence of blood?,No,No,True
+0028,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0202,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0060,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0081,Are secretions pooling or clearing?,Pooling,No,False
+0158,Is there supraglottic collapse during inspiration?,No,No,True
+0051,Is there a subglottic mass present?,No,No,True
+0161,Is there evidence of vocal granulomas?,No,No,True
+0030,Is there evidence of blood?,No,No,True
+0071,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0165,Is there a subglottic mass present?,Yes,No,False
+0150,Is there supraglottic collapse during inspiration?,No,No,True
+0095,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0225,Are secretions pooling or clearing?,Clearing,No,False
+0060,Is there evidence of blood?,No,No,True
+0031,Is there supraglottic collapse during inspiration?,No,No,True
+0161,Is there a subglottic mass present?,No,No,True
+0178,Are secretions pooling or clearing?,Clearing,No,False
+0037,Is there a subglottic mass present?,No,No,True
+0218,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0090,Is there evidence of vocal granulomas?,No,No,True
+0209,Is there supraglottic collapse during inspiration?,No,No,True
+0198,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0136,Is there evidence of vocal granulomas?,No,No,True
+0199,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0223,Is there a subglottic mass present?,No,No,True
+0109,Is there supraglottic collapse during inspiration?,No,No,True
+0177,Is there a subglottic mass present?,No,No,True
+0023,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0220,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0030,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0195,Is there evidence of vocal granulomas?,No,No,True
+0178,Is there evidence of vocal granulomas?,No,No,True
+0060,Is there a subglottic mass present?,No,No,True
+0207,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0060,Is there supraglottic collapse during inspiration?,No,No,True
+0133,Is vocal cord movement normal?,"Yes, normal movement","Yes, normal movement",True
+0149,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0167,Is there evidence of vocal granulomas?,No,No,True
+0135,Is there a subglottic mass present?,No,No,True
+0213,Is there a subglottic mass present?,Yes,No,False
+0131,Is there supraglottic collapse during inspiration?,Yes,No,False
+0030,Is there a subglottic mass present?,No,No,True
+0066,Is there supraglottic collapse during inspiration?,No,No,True
+0213,Is there evidence of vocal granulomas?,No,No,True
+0060,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0201,Is there supraglottic collapse during inspiration?,Yes,No,False
+0153,Is there evidence of vocal granulomas?,No,No,True
+0182,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0047,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0214,Is there evidence of vocal granulomas?,No,No,True
+0187,Is there evidence of blood?,No,No,True
+0130,Is there a subglottic mass present?,No,No,True
+0198,Are secretions pooling or clearing?,Pooling,No,False
+0149,Is there supraglottic collapse during inspiration?,No,No,True
+0209,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0176,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0188,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0024,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0031,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0157,Is there a subglottic mass present?,No,No,True
+0214,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0124,Are secretions pooling or clearing?,Clearing,No,False
+0116,Is there evidence of blood?,No,No,True
+0124,Is there evidence of vocal granulomas?,No,No,True
+0204,Are secretions pooling or clearing?,Clearing,No,False
+0097,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0183,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0088,Are secretions pooling or clearing?,Clearing,No,False
+0187,Are secretions pooling or clearing?,Clearing,No,False
+0221,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0166,Is there evidence of blood?,No,No,True
+0192,Is there evidence of blood?,No,No,True
+0107,Is there supraglottic collapse during inspiration?,No,No,True
+0094,Is there evidence of vocal granulomas?,No,No,True
+0042,Is there a subglottic mass present?,No,No,True
+0138,Is vocal cord movement normal?,"Yes, normal movement",No,False
+0080,Do vocal cords close completely during phonation?,"Yes, complete closure",No,False
+0105,Do vocal cords close completely during phonation?,"No, incomplete closure",No,False
+0186,Is there evidence of blood?,No,No,True
+0201,Is there a subglottic mass present?,No,No,True
+0125,Do vocal cords close completely during phonation?,"No, incomplete closure",No,False
+0097,Is there evidence of blood?,No,No,True

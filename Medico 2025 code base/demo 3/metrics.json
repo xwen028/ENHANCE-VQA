@@ -1,0 +1,11 @@
+{
+  "bleu": 0.16981539131159296,
+  "rouge1": 0.35912583242136564,
+  "rouge2": 0.1818356118647363,
+  "rougeL": 0.32720974765504884,
+  "meteor": 0.3311217576391849,
+  "num_valid": 100,
+  "num_total": 100,
+  "checkpoint": "/mnt/markwen/medico_quick_run/v2-20251224-060223/checkpoint-125",
+  "timestamp": "2025-12-24T06:32:07.531572"
+}

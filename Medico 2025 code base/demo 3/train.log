@@ -1,0 +1,943 @@
+================================================================================
+MEDICO 2025 SIMPLIFIED BASELINE - TRAINING LOG
+================================================================================
+Start time: 2025-12-24 06:01:06.286320
+Configuration: {
+  "seed": 42,
+  "dataset_name": "SimulaMet/Kvasir-VQA-x1",
+  "train_samples": 500,
+  "eval_samples": 100,
+  "model_name": "google/paligemma-3b-pt-224",
+  "model_type": "paligemma",
+  "num_train_epochs": 1,
+  "per_device_train_batch_size": 2,
+  "per_device_eval_batch_size": 4,
+  "gradient_accumulation_steps": 2,
+  "learning_rate": 2e-05,
+  "max_length": 512,
+  "output_dir": "./medico_quick_run",
+  "run_timestamp": "20251224_060106"
+}
+================================================================================
+
+run sh: `/usr/bin/python3 /home/xingdi/.local/lib/python3.10/site-packages/swift/cli/sft.py --model_type paligemma --model google/paligemma-3b-pt-224 --dataset data_quick/train.jsonl --val_dataset data_quick/eval.jsonl --num_train_epochs 1 --per_device_train_batch_size 2 --per_device_eval_batch_size 4 --gradient_accumulation_steps 2 --learning_rate 2e-05 --max_length 512 --output_dir medico_quick_run --seed 42`
+[INFO:swift] Successfully registered `/home/xingdi/.local/lib/python3.10/site-packages/swift/llm/dataset/data/dataset_info.json`.
+[INFO:swift] rank: -1, local_rank: -1, world_size: 1, local_world_size: 1
+[INFO:swift] Downloading the model from ModelScope Hub, model_id: google/paligemma-3b-pt-224
+[INFO:swift] Loading the model using model_dir: /home/xingdi/.cache/modelscope/hub/models/google/paligemma-3b-pt-224
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO:swift] Setting torch_dtype: torch.float32
+[INFO:swift] Because len(args.val_dataset) > 0, setting split_dataset_ratio: 0.0
+[INFO:swift] Setting args.lazy_tokenize: True
+[INFO:swift] Setting args.dataloader_num_workers: 1
+[INFO:swift] output_dir: /mnt/markwen/medico_quick_run/v2-20251224-060223
+[INFO:swift] Global seed set to 42
+[INFO:swift] args: TrainArguments(
+_n_gpu=-1,
+acc_strategy=token,
+accelerator_config={'dispatch_batches': False},
+adafactor=False,
+adalora_beta1=0.85,
+adalora_beta2=0.85,
+adalora_deltaT=1,
+adalora_init_r=12,
+adalora_orth_reg_weight=0.5,
+adalora_target_r=8,
+adalora_tfinal=0,
+adalora_tinit=0,
+adam_beta1=0.9,
+adam_beta2=0.95,
+adam_epsilon=1e-08,
+adapter_act=gelu,
+adapter_length=128,
+adapters=[],
+add_version=True,
+agent_template=None,
+aligner_lr=None,
+attn_impl=None,
+auto_find_batch_size=False,
+average_tokens_across_devices=True,
+batch_eval_metrics=False,
+bf16=False,
+bf16_full_eval=False,
+bnb_4bit_compute_dtype=torch.float32,
+bnb_4bit_quant_storage=None,
+bnb_4bit_quant_type=nf4,
+bnb_4bit_use_double_quant=True,
+boft_block_num=0,
+boft_block_size=4,
+boft_dropout=0.0,
+boft_n_butterfly_factor=1,
+cached_dataset=[],
+cached_val_dataset=[],
+check_model=True,
+ckpt_dir=None,
+columns={},
+create_checkpoint_symlink=False,
+custom_dataset_info=[],
+custom_register_path=[],
+data_seed=42,
+dataloader_drop_last=False,
+dataloader_num_workers=None,
+dataloader_persistent_workers=False,
+dataloader_pin_memory=True,
+dataloader_prefetch_factor=None,
+dataset=['data_quick/train.jsonl'],
+dataset_num_proc=1,
+dataset_shuffle=True,
+ddp_backend=None,
+ddp_broadcast_buffers=None,
+ddp_bucket_cap_mb=None,
+ddp_find_unused_parameters=None,
+ddp_timeout=18000000,
+debug=None,
+deepspeed=None,
+deepspeed_autotp_size=None,
+device_groups=None,
+device_map=None,
+disable_tqdm=None,
+do_eval=False,
+do_predict=False,
+do_train=False,
+download_mode=reuse_dataset_if_exists,
+ds3_gather_for_generation=True,
+early_stop_interval=None,
+enable_channel_loss=False,
+enable_dft_loss=False,
+eval_accumulation_steps=None,
+eval_dataset=[],
+eval_dataset_args=None,
+eval_delay=0,
+eval_do_concat_batches=True,
+eval_generation_config=None,
+eval_limit=None,
+eval_on_start=False,
+eval_steps=500,
+eval_strategy=steps,
+eval_use_evalscope=False,
+eval_use_gather_object=False,
+external_plugins=[],
+extra_eval_args=None,
+fourier_n_frequency=2000,
+fourier_scaling=300.0,
+fp16=True,
+fp16_backend=auto,
+fp16_full_eval=False,
+fp16_opt_level=O1,
+freeze_aligner=True,
+freeze_llm=False,
+freeze_parameters=[],
+freeze_parameters_ratio=0.0,
+freeze_parameters_regex=None,
+freeze_vit=True,
+fsdp=None,
+fsdp_config=None,
+fsdp_min_num_params=0,
+fsdp_transformer_layer_cls_to_wrap=None,
+full_determinism=False,
+galore_cos_threshold=0.4,
+galore_gamma_proj=2,
+galore_optim_per_parameter=False,
+galore_proj_bits=4,
+galore_proj_group_size=256,
+galore_proj_quant=False,
+galore_proj_type=std,
+galore_quantization=False,
+galore_queue_size=5,
+galore_rank=128,
+galore_scale=1.0,
+galore_target_modules=None,
+galore_update_proj_gap=50,
+galore_with_embedding=False,
+generation_config=None,
+generation_max_length=None,
+generation_num_beams=None,
+gradient_accumulation_steps=2,
+gradient_checkpointing=True,
+gradient_checkpointing_kwargs=None,
+greater_is_better=False,
+group_by_length=False,
+half_precision_backend=auto,
+hqq_axis=None,
+hub_always_push=False,
+hub_model_id=None,
+hub_private_repo=None,
+hub_revision=None,
+hub_strategy=every_save,
+hub_token=<HUB_TOKEN>,
+ignore_args_error=False,
+ignore_data_skip=False,
+include_for_metrics=[],
+include_inputs_for_metrics=False,
+include_num_input_tokens_seen=False,
+include_tokens_per_second=False,
+init_strategy=None,
+init_weights=True,
+interleave_prob=None,
+jit_mode_eval=False,
+label_names=None,
+label_smoothing_factor=0.0,
+lazy_tokenize=True,
+learning_rate=2e-05,
+length_column_name=length,
+liger_kernel_config=None,
+lisa_activated_layers=0,
+lisa_step_interval=20,
+llamapro_num_groups=None,
+llamapro_num_new_blocks=4,
+load_args=False,
+load_best_model_at_end=False,
+load_data_args=False,
+load_from_cache_file=False,
+local_rank=-1,
+local_repo_path=None,
+log_level=passive,
+log_level_replica=warning,
+log_on_each_node=True,
+logging_dir=/mnt/markwen/medico_quick_run/v2-20251224-060223/runs,
+logging_first_step=True,
+logging_nan_inf_filter=True,
+logging_steps=5,
+logging_strategy=steps,
+logprobs=False,
+lora_alpha=32,
+lora_bias=none,
+lora_dropout=0.05,
+lora_dtype=None,
+lora_ga_batch_size=2,
+lora_ga_direction=ArB2r,
+lora_ga_iters=2,
+lora_ga_max_length=1024,
+lora_ga_scale=stable,
+lora_ga_stable_gamma=16,
+lora_modules=[],
+lora_rank=8,
+lorap_lr_ratio=None,
+loss_scale=default,
+loss_type=None,
+lr_scheduler_kwargs=None,
+lr_scheduler_type=cosine,
+max_epochs=None,
+max_grad_norm=1.0,
+max_length=512,
+max_memory={},
+max_model_len=None,
+max_new_tokens=64,
+max_pixels=None,
+max_steps=-1,
+metric=None,
+metric_for_best_model=loss,
+model=google/paligemma-3b-pt-224,
+model_author=None,
+model_kwargs={},
+model_name=None,
+model_revision=None,
+model_type=paligemma,
+modules_to_save=[],
+mp_parameters=,
+neftune_noise_alpha=None,
+new_special_tokens=[],
+no_cuda=False,
+norm_bbox=None,
+num_beams=1,
+num_labels=None,
+num_train_epochs=1.0,
+optim=adamw_torch,
+optim_args=None,
+optim_target_modules=None,
+optimizer=None,
+output_dir=/mnt/markwen/medico_quick_run/v2-20251224-060223,
+overwrite_output_dir=False,
+packing=False,
+packing_length=None,
+packing_num_proc=1,
+padding_free=False,
+padding_side=right,
+parallelism_config=None,
+past_index=-1,
+per_device_eval_batch_size=4,
+per_device_train_batch_size=2,
+predict_with_generate=False,
+prediction_loss_only=False,
+problem_type=None,
+project=huggingface,
+push_to_hub=False,
+push_to_hub_model_id=None,
+push_to_hub_organization=None,
+push_to_hub_token=<PUSH_TO_HUB_TOKEN>,
+quant_bits=None,
+quant_method=None,
+ray_exp_name=None,
+ray_scope=last,
+reft_args=None,
+reft_intervention_type=LoreftIntervention,
+reft_layer_key=None,
+reft_layers=None,
+reft_rank=4,
+remove_unused_columns=True,
+repetition_penalty=None,
+report_to=['tensorboard'],
+response_prefix=None,
+restore_callback_states_from_checkpoint=False,
+resume_from_checkpoint=None,
+resume_only_model=False,
+rope_scaling=None,
+router_aux_loss_coef=0.0,
+run_name=/mnt/markwen/medico_quick_run/v2-20251224-060223,
+save_on_each_node=False,
+save_only_model=False,
+save_safetensors=True,
+save_steps=500,
+save_strategy=steps,
+save_total_limit=None,
+seed=42,
+sequence_parallel_size=1,
+shuffle_buffer_size=1000,
+skip_memory_metrics=True,
+sortish_sampler=False,
+split_dataset_ratio=0.0,
+stop_words=[],
+stopping_strategy=first_exhausted,
+stream=False,
+streaming=False,
+strict=False,
+swanlab_exp_name=None,
+swanlab_lark_secret=None,
+swanlab_lark_webhook_url=None,
+swanlab_mode=cloud,
+swanlab_project=None,
+swanlab_token=<SWANLAB_TOKEN>,
+swanlab_workspace=None,
+system=None,
+target_modules=['all-linear'],
+target_parameters=None,
+target_regex=None,
+task_type=causal_lm,
+temperature=0.0,
+template=paligemma,
+template_backend=swift,
+tf32=None,
+top_k=None,
+top_logprobs=None,
+top_p=None,
+torch_compile=False,
+torch_compile_backend=None,
+torch_compile_mode=None,
+torch_dtype=torch.float32,
+torch_empty_cache_steps=None,
+torchdynamo=None,
+tpu_metrics_debug=False,
+tpu_num_cores=None,
+trackio_space_id=trackio,
+train_dataloader_shuffle=True,
+train_type=lora,
+trainable_parameters=[],
+trainable_parameters_regex=None,
+truncation_strategy=delete,
+tuner_backend=peft,
+use_chat_template=True,
+use_cpu=False,
+use_dora=False,
+use_flash_ckpt=False,
+use_galore=False,
+use_hf=False,
+use_legacy_prediction_loop=False,
+use_liger_kernel=False,
+use_logits_to_keep=None,
+use_mps_device=False,
+use_ray=False,
+use_rslora=False,
+use_swift_lora=False,
+val_dataset=['data_quick/eval.jsonl'],
+val_dataset_shuffle=False,
+vera_d_initial=0.1,
+vera_dropout=0.0,
+vera_projection_prng_key=0,
+vera_rank=256,
+vit_gradient_checkpointing=None,
+vit_lr=None,
+warmup_ratio=0.0,
+warmup_steps=0,
+weight_decay=0.1,
+zero_hpz_partition_size=None,
+)
+[INFO:swift] Downloading the model from ModelScope Hub, model_id: google/paligemma-3b-pt-224
+[INFO:swift] Loading the model using model_dir: /home/xingdi/.cache/modelscope/hub/models/google/paligemma-3b-pt-224
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+[INFO:swift] model_kwargs: {'device_map': 'auto', 'dtype': torch.float32}
+Downloading Model from https://www.modelscope.cn to directory: /home/xingdi/.cache/modelscope/hub/models/google/paligemma-3b-pt-224
+Downloading Model from https://www.modelscope.cn to directory: /home/xingdi/.cache/modelscope/hub/models/google/paligemma-3b-pt-224
+
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]
+Loading checkpoint shards:  33%|███▎      | 1/3 [00:02<00:04,  2.30s/it]
+Loading checkpoint shards:  67%|██████▋   | 2/3 [00:03<00:01,  1.64s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:03<00:00,  1.06s/it]
+Loading checkpoint shards: 100%|██████████| 3/3 [00:03<00:00,  1.28s/it]
+[INFO:swift] model.hf_device_map: {'model.vision_tower': 0, 'model.multi_modal_projector': 0, 'model.language_model.embed_tokens': 0, 'lm_head': 0, 'model.language_model.layers.0': 0, 'model.language_model.layers.1': 0, 'model.language_model.layers.2': 0, 'model.language_model.layers.3': 0, 'model.language_model.layers.4': 1, 'model.language_model.layers.5': 1, 'model.language_model.layers.6': 1, 'model.language_model.layers.7': 1, 'model.language_model.layers.8': 1, 'model.language_model.layers.9': 1, 'model.language_model.layers.10': 1, 'model.language_model.layers.11': 1, 'model.language_model.layers.12': 1, 'model.language_model.layers.13': 1, 'model.language_model.layers.14': 1, 'model.language_model.layers.15': 1, 'model.language_model.layers.16': 1, 'model.language_model.layers.17': 1, 'model.language_model.norm': 1, 'model.language_model.rotary_emb': 1}
+[INFO:swift] model_info: ModelInfo(model_type='paligemma', model_dir='/home/xingdi/.cache/modelscope/hub/models/google/paligemma-3b-pt-224', torch_dtype=torch.float32, max_model_len=8192, quant_method=None, quant_bits=None, rope_scaling=None, is_moe_model=False, is_multimodal=True, config=PaliGemmaConfig {
+  "architectures": [
+    "PaliGemmaForConditionalGeneration"
+  ],
+  "bos_token_id": 2,
+  "dtype": "float32",
+  "eos_token_id": 1,
+  "hidden_size": 2048,
+  "ignore_index": -100,
+  "image_token_index": 257152,
+  "model_type": "paligemma",
+  "pad_token_id": 0,
+  "projection_dim": 2048,
+  "text_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "dtype": "float32",
+    "head_dim": 256,
+    "hidden_act": "gelu_pytorch_tanh",
+    "hidden_activation": null,
+    "hidden_size": 2048,
+    "initializer_range": 0.02,
+    "intermediate_size": 16384,
+    "max_position_embeddings": 8192,
+    "model_type": "gemma",
+    "num_attention_heads": 8,
+    "num_hidden_layers": 18,
+    "num_image_tokens": 256,
+    "num_key_value_heads": 1,
+    "rms_norm_eps": 1e-06,
+    "rope_theta": 10000.0,
+    "use_cache": true,
+    "vocab_size": 257216
+  },
+  "transformers_version": "4.57.3",
+  "vision_config": {
+    "attention_dropout": 0.0,
+    "dtype": "float32",
+    "hidden_act": "gelu_pytorch_tanh",
+    "hidden_size": 1152,
+    "image_size": 224,
+    "intermediate_size": 4304,
+    "layer_norm_eps": 1e-06,
+    "model_type": "siglip_vision_model",
+    "num_attention_heads": 16,
+    "num_channels": 3,
+    "num_hidden_layers": 27,
+    "num_image_tokens": 256,
+    "pad_token_id": 0,
+    "patch_size": 14,
+    "projection_dim": 2048,
+    "projector_hidden_act": "gelu_fast",
+    "vision_use_head": false
+  }
+}
+, task_type='causal_lm', num_labels=None)
+[INFO:swift] model.generation_config: GenerationConfig {
+  "bos_token_id": 2,
+  "eos_token_id": 1,
+  "max_new_tokens": 64,
+  "pad_token_id": 0
+}
+
+[INFO:swift] default_system: None
+[INFO:swift] max_length: 512
+[INFO:swift] response_prefix: ''
+[INFO:swift] agent_template: react_en
+[INFO:swift] norm_bbox: norm1000
+[INFO:swift] Setting ROOT_IMAGE_DIR: None. You can adjust this hyperparameter through the environment variable: `ROOT_IMAGE_DIR`.
+[INFO:swift] Start time of running main: 2025-12-24 06:02:35.751212
+[INFO:swift] swift.__version__: 3.11.2
+
+Map:   0%|          | 0/500 [00:00<?, ? examples/s]
+Map: 100%|██████████| 500/500 [00:00<00:00, 9678.97 examples/s]
+
+Map:   0%|          | 0/100 [00:00<?, ? examples/s]
+Map: 100%|██████████| 100/100 [00:00<00:00, 3507.09 examples/s]
+[INFO:swift] train_dataset: Dataset({
+    features: ['messages', 'images'],
+    num_rows: 500
+})
+[INFO:swift] val_dataset: Dataset({
+    features: ['messages', 'images'],
+    num_rows: 100
+})
+[INFO:swift] [INPUT_IDS] [257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 257152, 2, 7162, 1104, 1089, 4433, 689, 2656, 3741, 235290, 5023, 51728, 2835, 235336, 108, 92323, 576, 3741, 235290, 5023, 51728, 8674, 1]
+[INFO:swift] [INPUT] [257152 * 256]<bos>Are there any green or black box-like artifacts present?
+evidence of box-like artifacts observed<eos>
+[INFO:swift] [LABELS_IDS] [-100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, -100, 92323, 576, 3741, 235290, 5023, 51728, 8674, 1]
+[INFO:swift] [LABELS] [-100 * 270]evidence of box-like artifacts observed<eos>
+[INFO:swift] The TrainArguments will be saved in: /mnt/markwen/medico_quick_run/v2-20251224-060223/args.json
+[INFO:swift] lora_config: LoraConfig(task_type='CAUSAL_LM', peft_type=<PeftType.LORA: 'LORA'>, auto_mapping=None, peft_version='0.18.0', base_model_name_or_path='/home/xingdi/.cache/modelscope/hub/models/google/paligemma-3b-pt-224', revision=None, inference_mode=False, r=8, target_modules='^(model.language_model.*\\.(up_proj|q_proj|k_proj|o_proj|gate_proj|v_proj|down_proj))$', exclude_modules=None, lora_alpha=32, lora_dropout=0.05, fan_in_fan_out=False, bias='none', use_rslora=False, modules_to_save=[], init_lora_weights=True, layers_to_transform=None, layers_pattern=None, rank_pattern={}, alpha_pattern={}, megatron_config=None, megatron_core='megatron.core', trainable_token_indices=None, loftq_config={}, eva_config=None, corda_config=None, use_dora=False, alora_invocation_tokens=None, use_qalora=False, qalora_group_size=16, layer_replication=None, runtime_config=LoraRuntimeConfig(ephemeral_gpu_offload=False), lora_bias=False, target_parameters=None, arrow_config=None, ensure_weight_tying=False, lora_dtype=None, lorap_lr_ratio=None, lorap_emb_lr=1e-06)
+[INFO:swift] model: PeftModelForCausalLM(
+  (base_model): LoraModel(
+    (model): PaliGemmaForConditionalGeneration(
+      (model): PaliGemmaModel(
+        (vision_tower): SiglipVisionModel(
+          (vision_model): SiglipVisionTransformer(
+            (embeddings): SiglipVisionEmbeddings(
+              (patch_embedding): Conv2d(3, 1152, kernel_size=(14, 14), stride=(14, 14), padding=valid)
+              (position_embedding): Embedding(256, 1152)
+            )
+            (encoder): SiglipEncoder(
+              (layers): ModuleList(
+                (0-26): 27 x SiglipEncoderLayer(
+                  (layer_norm1): LayerNorm((1152,), eps=1e-06, elementwise_affine=True)
+                  (self_attn): SiglipAttention(
+                    (k_proj): Linear(in_features=1152, out_features=1152, bias=True)
+                    (v_proj): Linear(in_features=1152, out_features=1152, bias=True)
+                    (q_proj): Linear(in_features=1152, out_features=1152, bias=True)
+                    (out_proj): Linear(in_features=1152, out_features=1152, bias=True)
+                  )
+                  (layer_norm2): LayerNorm((1152,), eps=1e-06, elementwise_affine=True)
+                  (mlp): SiglipMLP(
+                    (activation_fn): GELUTanh()
+                    (fc1): Linear(in_features=1152, out_features=4304, bias=True)
+                    (fc2): Linear(in_features=4304, out_features=1152, bias=True)
+                  )
+                )
+              )
+            )
+            (post_layernorm): LayerNorm((1152,), eps=1e-06, elementwise_affine=True)
+          )
+        )
+        (multi_modal_projector): PaliGemmaMultiModalProjector(
+          (linear): Linear(in_features=1152, out_features=2048, bias=True)
+        )
+        (language_model): GemmaModel(
+          (embed_tokens): Embedding(257216, 2048, padding_idx=0)
+          (layers): ModuleList(
+            (0-17): 18 x GemmaDecoderLayer(
+              (self_attn): GemmaAttention(
+                (q_proj): lora.Linear(
+                  (base_layer): Linear(in_features=2048, out_features=2048, bias=False)
+                  (lora_dropout): ModuleDict(
+                    (default): Dropout(p=0.05, inplace=False)
+                  )
+                  (lora_A): ModuleDict(
+                    (default): Linear(in_features=2048, out_features=8, bias=False)
+                  )
+                  (lora_B): ModuleDict(
+                    (default): Linear(in_features=8, out_features=2048, bias=False)
+                  )
+                  (lora_embedding_A): ParameterDict()
+                  (lora_embedding_B): ParameterDict()
+                  (lora_magnitude_vector): ModuleDict()
+                )
+                (k_proj): lora.Linear(
+                  (base_layer): Linear(in_features=2048, out_features=256, bias=False)
+                  (lora_dropout): ModuleDict(
+                    (default): Dropout(p=0.05, inplace=False)
+                  )
+                  (lora_A): ModuleDict(
+                    (default): Linear(in_features=2048, out_features=8, bias=False)
+                  )
+                  (lora_B): ModuleDict(
+                    (default): Linear(in_features=8, out_features=256, bias=False)
+                  )
+                  (lora_embedding_A): ParameterDict()
+                  (lora_embedding_B): ParameterDict()
+                  (lora_magnitude_vector): ModuleDict()
+                )
+                (v_proj): lora.Linear(
+                  (base_layer): Linear(in_features=2048, out_features=256, bias=False)
+                  (lora_dropout): ModuleDict(
+                    (default): Dropout(p=0.05, inplace=False)
+                  )
+                  (lora_A): ModuleDict(
+                    (default): Linear(in_features=2048, out_features=8, bias=False)
+                  )
+                  (lora_B): ModuleDict(
+                    (default): Linear(in_features=8, out_features=256, bias=False)
+                  )
+                  (lora_embedding_A): ParameterDict()
+                  (lora_embedding_B): ParameterDict()
+                  (lora_magnitude_vector): ModuleDict()
+                )
+                (o_proj): lora.Linear(
+                  (base_layer): Linear(in_features=2048, out_features=2048, bias=False)
+                  (lora_dropout): ModuleDict(
+                    (default): Dropout(p=0.05, inplace=False)
+                  )
+                  (lora_A): ModuleDict(
+                    (default): Linear(in_features=2048, out_features=8, bias=False)
+                  )
+                  (lora_B): ModuleDict(
+                    (default): Linear(in_features=8, out_features=2048, bias=False)
+                  )
+                  (lora_embedding_A): ParameterDict()
+                  (lora_embedding_B): ParameterDict()
+                  (lora_magnitude_vector): ModuleDict()
+                )
+              )
+              (mlp): GemmaMLP(
+                (gate_proj): lora.Linear(
+                  (base_layer): Linear(in_features=2048, out_features=16384, bias=False)
+                  (lora_dropout): ModuleDict(
+                    (default): Dropout(p=0.05, inplace=False)
+                  )
+                  (lora_A): ModuleDict(
+                    (default): Linear(in_features=2048, out_features=8, bias=False)
+                  )
+                  (lora_B): ModuleDict(
+                    (default): Linear(in_features=8, out_features=16384, bias=False)
+                  )
+                  (lora_embedding_A): ParameterDict()
+                  (lora_embedding_B): ParameterDict()
+                  (lora_magnitude_vector): ModuleDict()
+                )
+                (up_proj): lora.Linear(
+                  (base_layer): Linear(in_features=2048, out_features=16384, bias=False)
+                  (lora_dropout): ModuleDict(
+                    (default): Dropout(p=0.05, inplace=False)
+                  )
+                  (lora_A): ModuleDict(
+                    (default): Linear(in_features=2048, out_features=8, bias=False)
+                  )
+                  (lora_B): ModuleDict(
+                    (default): Linear(in_features=8, out_features=16384, bias=False)
+                  )
+                  (lora_embedding_A): ParameterDict()
+                  (lora_embedding_B): ParameterDict()
+                  (lora_magnitude_vector): ModuleDict()
+                )
+                (down_proj): lora.Linear(
+                  (base_layer): Linear(in_features=16384, out_features=2048, bias=False)
+                  (lora_dropout): ModuleDict(
+                    (default): Dropout(p=0.05, inplace=False)
+                  )
+                  (lora_A): ModuleDict(
+                    (default): Linear(in_features=16384, out_features=8, bias=False)
+                  )
+                  (lora_B): ModuleDict(
+                    (default): Linear(in_features=8, out_features=2048, bias=False)
+                  )
+                  (lora_embedding_A): ParameterDict()
+                  (lora_embedding_B): ParameterDict()
+                  (lora_magnitude_vector): ModuleDict()
+                )
+                (act_fn): GELUTanh()
+              )
+              (input_layernorm): GemmaRMSNorm((2048,), eps=1e-06)
+              (post_attention_layernorm): GemmaRMSNorm((2048,), eps=1e-06)
+            )
+          )
+          (norm): GemmaRMSNorm((2048,), eps=1e-06)
+          (rotary_emb): GemmaRotaryEmbedding()
+        )
+      )
+      (lm_head): Linear(in_features=2048, out_features=257216, bias=False)
+    )
+  )
+)
+[INFO:swift] model_parameter_info: PeftModelForCausalLM: 2933.2723M Params (9.8058M Trainable [0.3343%]), 0.0004M Buffers.
+[INFO:swift] use_reentrant: True
+[INFO:swift] The logging file will be saved in: /mnt/markwen/medico_quick_run/v2-20251224-060223/logging.jsonl
+[INFO:swift] Successfully registered post_encode hook: ['PeftModelForCausalLM'].
+
+Train:   0%|          | 0/125 [00:00<?, ?it/s][INFO:swift] use_logits_to_keep: False
+
+Train:   1%|          | 1/125 [00:02<05:14,  2.54s/it]
+                                                      
+
+Train:   1%|          | 1/125 [00:02<05:14,  2.54s/it]
+Train:   1%|          | 1/125 [00:02<05:14,  2.54s/it]
+Train:   2%|▏         | 2/125 [00:03<03:19,  1.62s/it]
+Train:   2%|▏         | 3/125 [00:04<02:33,  1.25s/it]
+Train:   3%|▎         | 4/125 [00:05<02:08,  1.06s/it]
+Train:   4%|▍         | 5/125 [00:05<01:53,  1.05it/s]
+                                                      
+
+Train:   4%|▍         | 5/125 [00:05<01:53,  1.05it/s]
+Train:   4%|▍         | 5/125 [00:05<01:53,  1.05it/s]
+Train:   5%|▍         | 6/125 [00:06<01:45,  1.13it/s]
+Train:   6%|▌         | 7/125 [00:07<01:50,  1.06it/s]
+Train:   6%|▋         | 8/125 [00:08<01:43,  1.13it/s]
+Train:   7%|▋         | 9/125 [00:09<01:37,  1.19it/s]
+Train:   8%|▊         | 10/125 [00:09<01:34,  1.22it/s]
+                                                       
+
+Train:   8%|▊         | 10/125 [00:09<01:34,  1.22it/s]
+Train:   8%|▊         | 10/125 [00:09<01:34,  1.22it/s]
+Train:   9%|▉         | 11/125 [00:10<01:29,  1.27it/s]
+Train:  10%|▉         | 12/125 [00:11<01:26,  1.31it/s]
+Train:  10%|█         | 13/125 [00:12<01:23,  1.34it/s]
+Train:  11%|█         | 14/125 [00:12<01:20,  1.38it/s]
+Train:  12%|█▏        | 15/125 [00:13<01:19,  1.39it/s]
+                                                       
+
+Train:  12%|█▏        | 15/125 [00:13<01:19,  1.39it/s]
+Train:  12%|█▏        | 15/125 [00:13<01:19,  1.39it/s]
+Train:  13%|█▎        | 16/125 [00:14<01:25,  1.28it/s]
+Train:  14%|█▎        | 17/125 [00:15<01:21,  1.32it/s]
+Train:  14%|█▍        | 18/125 [00:15<01:19,  1.35it/s]
+Train:  15%|█▌        | 19/125 [00:16<01:18,  1.35it/s]
+Train:  16%|█▌        | 20/125 [00:17<01:16,  1.37it/s]
+                                                       
+
+Train:  16%|█▌        | 20/125 [00:17<01:16,  1.37it/s]
+Train:  16%|█▌        | 20/125 [00:17<01:16,  1.37it/s]
+Train:  17%|█▋        | 21/125 [00:17<01:15,  1.38it/s]
+Train:  18%|█▊        | 22/125 [00:18<01:14,  1.39it/s]
+Train:  18%|█▊        | 23/125 [00:19<01:12,  1.40it/s]
+Train:  19%|█▉        | 24/125 [00:20<01:11,  1.41it/s]
+Train:  20%|██        | 25/125 [00:20<01:11,  1.41it/s]
+                                                       
+
+Train:  20%|██        | 25/125 [00:20<01:11,  1.41it/s]
+Train:  20%|██        | 25/125 [00:20<01:11,  1.41it/s]
+Train:  21%|██        | 26/125 [00:21<01:10,  1.41it/s]
+Train:  22%|██▏       | 27/125 [00:22<01:10,  1.38it/s]
+Train:  22%|██▏       | 28/125 [00:22<01:09,  1.40it/s]
+Train:  23%|██▎       | 29/125 [00:23<01:08,  1.41it/s]
+Train:  24%|██▍       | 30/125 [00:24<01:07,  1.41it/s]
+                                                       
+
+Train:  24%|██▍       | 30/125 [00:24<01:07,  1.41it/s]
+Train:  24%|██▍       | 30/125 [00:24<01:07,  1.41it/s]
+Train:  25%|██▍       | 31/125 [00:25<01:06,  1.41it/s]
+Train:  26%|██▌       | 32/125 [00:25<01:05,  1.41it/s]
+Train:  26%|██▋       | 33/125 [00:26<01:04,  1.42it/s]
+Train:  27%|██▋       | 34/125 [00:27<01:04,  1.42it/s]
+Train:  28%|██▊       | 35/125 [00:27<01:03,  1.42it/s]
+                                                       
+
+Train:  28%|██▊       | 35/125 [00:27<01:03,  1.42it/s]
+Train:  28%|██▊       | 35/125 [00:27<01:03,  1.42it/s]
+Train:  29%|██▉       | 36/125 [00:28<01:02,  1.42it/s]
+Train:  30%|██▉       | 37/125 [00:29<01:02,  1.42it/s]
+Train:  30%|███       | 38/125 [00:29<01:01,  1.42it/s]
+Train:  31%|███       | 39/125 [00:30<01:00,  1.43it/s]
+Train:  32%|███▏      | 40/125 [00:31<00:59,  1.43it/s]
+                                                       
+
+Train:  32%|███▏      | 40/125 [00:31<00:59,  1.43it/s]
+Train:  32%|███▏      | 40/125 [00:31<00:59,  1.43it/s]
+Train:  33%|███▎      | 41/125 [00:32<00:58,  1.42it/s]
+Train:  34%|███▎      | 42/125 [00:32<00:58,  1.43it/s]
+Train:  34%|███▍      | 43/125 [00:33<00:57,  1.42it/s]
+Train:  35%|███▌      | 44/125 [00:34<00:56,  1.42it/s]
+Train:  36%|███▌      | 45/125 [00:34<00:56,  1.42it/s]
+                                                       
+
+Train:  36%|███▌      | 45/125 [00:34<00:56,  1.42it/s]
+Train:  36%|███▌      | 45/125 [00:34<00:56,  1.42it/s]
+Train:  37%|███▋      | 46/125 [00:35<00:55,  1.42it/s]
+Train:  38%|███▊      | 47/125 [00:36<00:54,  1.42it/s]
+Train:  38%|███▊      | 48/125 [00:36<00:54,  1.42it/s]
+Train:  39%|███▉      | 49/125 [00:37<00:53,  1.42it/s]
+Train:  40%|████      | 50/125 [00:38<00:52,  1.42it/s]
+                                                       
+
+Train:  40%|████      | 50/125 [00:38<00:52,  1.42it/s]
+Train:  40%|████      | 50/125 [00:38<00:52,  1.42it/s]
+Train:  41%|████      | 51/125 [00:39<00:52,  1.41it/s]
+Train:  42%|████▏     | 52/125 [00:39<00:52,  1.40it/s]
+Train:  42%|████▏     | 53/125 [00:40<00:51,  1.40it/s]
+Train:  43%|████▎     | 54/125 [00:41<00:50,  1.40it/s]
+Train:  44%|████▍     | 55/125 [00:41<00:49,  1.41it/s]
+                                                       
+
+Train:  44%|████▍     | 55/125 [00:41<00:49,  1.41it/s]
+Train:  44%|████▍     | 55/125 [00:41<00:49,  1.41it/s]
+Train:  45%|████▍     | 56/125 [00:42<00:48,  1.41it/s]
+Train:  46%|████▌     | 57/125 [00:43<00:48,  1.41it/s]
+Train:  46%|████▋     | 58/125 [00:44<00:47,  1.41it/s]
+Train:  47%|████▋     | 59/125 [00:44<00:46,  1.42it/s]
+Train:  48%|████▊     | 60/125 [00:45<00:45,  1.42it/s]
+                                                       
+
+Train:  48%|████▊     | 60/125 [00:45<00:45,  1.42it/s]
+Train:  48%|████▊     | 60/125 [00:45<00:45,  1.42it/s]
+Train:  49%|████▉     | 61/125 [00:46<00:45,  1.41it/s]
+Train:  50%|████▉     | 62/125 [00:46<00:44,  1.42it/s]
+Train:  50%|█████     | 63/125 [00:47<00:43,  1.42it/s]
+Train:  51%|█████     | 64/125 [00:48<00:43,  1.41it/s]
+Train:  52%|█████▏    | 65/125 [00:49<00:42,  1.41it/s]
+                                                       
+
+Train:  52%|█████▏    | 65/125 [00:49<00:42,  1.41it/s]
+Train:  52%|█████▏    | 65/125 [00:49<00:42,  1.41it/s]
+Train:  53%|█████▎    | 66/125 [00:49<00:41,  1.41it/s]
+Train:  54%|█████▎    | 67/125 [00:50<00:41,  1.40it/s]
+Train:  54%|█████▍    | 68/125 [00:51<00:40,  1.40it/s]
+Train:  55%|█████▌    | 69/125 [00:51<00:39,  1.40it/s]
+Train:  56%|█████▌    | 70/125 [00:52<00:39,  1.41it/s]
+                                                       
+
+Train:  56%|█████▌    | 70/125 [00:52<00:39,  1.41it/s]
+Train:  56%|█████▌    | 70/125 [00:52<00:39,  1.41it/s]
+Train:  57%|█████▋    | 71/125 [00:53<00:38,  1.40it/s]
+Train:  58%|█████▊    | 72/125 [00:54<00:37,  1.41it/s]
+Train:  58%|█████▊    | 73/125 [00:54<00:37,  1.40it/s]
+Train:  59%|█████▉    | 74/125 [00:55<00:36,  1.41it/s]
+Train:  60%|██████    | 75/125 [00:56<00:35,  1.41it/s]
+                                                       
+
+Train:  60%|██████    | 75/125 [00:56<00:35,  1.41it/s]
+Train:  60%|██████    | 75/125 [00:56<00:35,  1.41it/s]
+Train:  61%|██████    | 76/125 [00:56<00:34,  1.41it/s]
+Train:  62%|██████▏   | 77/125 [00:57<00:33,  1.41it/s]
+Train:  62%|██████▏   | 78/125 [00:58<00:33,  1.41it/s]
+Train:  63%|██████▎   | 79/125 [00:59<00:32,  1.40it/s]
+Train:  64%|██████▍   | 80/125 [00:59<00:31,  1.41it/s]
+                                                       
+
+Train:  64%|██████▍   | 80/125 [00:59<00:31,  1.41it/s]
+Train:  64%|██████▍   | 80/125 [00:59<00:31,  1.41it/s]
+Train:  65%|██████▍   | 81/125 [01:00<00:31,  1.40it/s]
+Train:  66%|██████▌   | 82/125 [01:01<00:30,  1.41it/s]
+Train:  66%|██████▋   | 83/125 [01:01<00:29,  1.41it/s]
+Train:  67%|██████▋   | 84/125 [01:02<00:29,  1.41it/s]
+Train:  68%|██████▊   | 85/125 [01:03<00:28,  1.41it/s]
+                                                       
+
+Train:  68%|██████▊   | 85/125 [01:03<00:28,  1.41it/s]
+Train:  68%|██████▊   | 85/125 [01:03<00:28,  1.41it/s]
+Train:  69%|██████▉   | 86/125 [01:03<00:27,  1.41it/s]
+Train:  70%|██████▉   | 87/125 [01:04<00:27,  1.41it/s]
+Train:  70%|███████   | 88/125 [01:05<00:26,  1.41it/s]
+Train:  71%|███████   | 89/125 [01:06<00:25,  1.41it/s]
+Train:  72%|███████▏  | 90/125 [01:06<00:24,  1.40it/s]
+                                                       
+
+Train:  72%|███████▏  | 90/125 [01:06<00:24,  1.40it/s]
+Train:  72%|███████▏  | 90/125 [01:06<00:24,  1.40it/s]
+Train:  73%|███████▎  | 91/125 [01:07<00:24,  1.40it/s]
+Train:  74%|███████▎  | 92/125 [01:08<00:23,  1.41it/s]
+Train:  74%|███████▍  | 93/125 [01:08<00:22,  1.41it/s]
+Train:  75%|███████▌  | 94/125 [01:09<00:22,  1.41it/s]
+Train:  76%|███████▌  | 95/125 [01:10<00:21,  1.41it/s]
+                                                       
+
+Train:  76%|███████▌  | 95/125 [01:10<00:21,  1.41it/s]
+Train:  76%|███████▌  | 95/125 [01:10<00:21,  1.41it/s]
+Train:  77%|███████▋  | 96/125 [01:11<00:20,  1.40it/s]
+Train:  78%|███████▊  | 97/125 [01:11<00:19,  1.41it/s]
+Train:  78%|███████▊  | 98/125 [01:12<00:19,  1.41it/s]
+Train:  79%|███████▉  | 99/125 [01:13<00:18,  1.41it/s]
+Train:  80%|████████  | 100/125 [01:13<00:17,  1.41it/s]
+                                                        
+
+Train:  80%|████████  | 100/125 [01:13<00:17,  1.41it/s]
+Train:  80%|████████  | 100/125 [01:13<00:17,  1.41it/s]
+Train:  81%|████████  | 101/125 [01:14<00:17,  1.40it/s]
+Train:  82%|████████▏ | 102/125 [01:15<00:16,  1.41it/s]
+Train:  82%|████████▏ | 103/125 [01:16<00:15,  1.40it/s]
+Train:  83%|████████▎ | 104/125 [01:16<00:14,  1.41it/s]
+Train:  84%|████████▍ | 105/125 [01:17<00:14,  1.41it/s]
+                                                        
+
+Train:  84%|████████▍ | 105/125 [01:17<00:14,  1.41it/s]
+Train:  84%|████████▍ | 105/125 [01:17<00:14,  1.41it/s]
+Train:  85%|████████▍ | 106/125 [01:18<00:13,  1.40it/s]
+Train:  86%|████████▌ | 107/125 [01:18<00:12,  1.40it/s]
+Train:  86%|████████▋ | 108/125 [01:19<00:12,  1.40it/s]
+Train:  87%|████████▋ | 109/125 [01:20<00:11,  1.40it/s]
+Train:  88%|████████▊ | 110/125 [01:21<00:10,  1.40it/s]
+                                                        
+
+Train:  88%|████████▊ | 110/125 [01:21<00:10,  1.40it/s]
+Train:  88%|████████▊ | 110/125 [01:21<00:10,  1.40it/s]
+Train:  89%|████████▉ | 111/125 [01:21<00:10,  1.40it/s]
+Train:  90%|████████▉ | 112/125 [01:22<00:09,  1.40it/s]
+Train:  90%|█████████ | 113/125 [01:23<00:08,  1.40it/s]
+Train:  91%|█████████ | 114/125 [01:23<00:07,  1.40it/s]
+Train:  92%|█████████▏| 115/125 [01:24<00:07,  1.41it/s]
+                                                        
+
+Train:  92%|█████████▏| 115/125 [01:24<00:07,  1.41it/s]
+Train:  92%|█████████▏| 115/125 [01:24<00:07,  1.41it/s]
+Train:  93%|█████████▎| 116/125 [01:25<00:06,  1.40it/s]
+Train:  94%|█████████▎| 117/125 [01:26<00:05,  1.40it/s]
+Train:  94%|█████████▍| 118/125 [01:26<00:04,  1.41it/s]
+Train:  95%|█████████▌| 119/125 [01:27<00:04,  1.41it/s]
+Train:  96%|█████████▌| 120/125 [01:28<00:03,  1.39it/s]
+                                                        
+
+Train:  96%|█████████▌| 120/125 [01:28<00:03,  1.39it/s]
+Train:  96%|█████████▌| 120/125 [01:28<00:03,  1.39it/s]
+Train:  97%|█████████▋| 121/125 [01:28<00:02,  1.38it/s]
+Train:  98%|█████████▊| 122/125 [01:29<00:02,  1.39it/s]
+Train:  98%|█████████▊| 123/125 [01:30<00:01,  1.40it/s]
+Train:  99%|█████████▉| 124/125 [01:31<00:00,  1.40it/s]
+Train: 100%|██████████| 125/125 [01:31<00:00,  1.40it/s]
+                                                        
+
+Train: 100%|██████████| 125/125 [01:31<00:00,  1.40it/s]
+Train: 100%|██████████| 125/125 [01:31<00:00,  1.40it/s]{'loss': 3.69442797, 'grad_norm': inf, 'learning_rate': 2e-05, 'token_acc': 0.31818182, 'epoch': 0.01, 'global_step/max_steps': '1/125', 'percentage': '0.80%', 'elapsed_time': '2s', 'remaining_time': '5m 15s', 'memory(GiB)': 14.89, 'train_speed(iter/s)': 0.392744}
+{'loss': 3.81533813, 'grad_norm': 5.57417059, 'learning_rate': 1.995e-05, 'token_acc': 0.40758294, 'epoch': 0.04, 'global_step/max_steps': '5/125', 'percentage': '4.00%', 'elapsed_time': '5s', 'remaining_time': '2m 20s', 'memory(GiB)': 14.98, 'train_speed(iter/s)': 0.854101}
+{'loss': 2.88030548, 'grad_norm': 4.03213453, 'learning_rate': 1.975e-05, 'token_acc': 0.45014245, 'epoch': 0.08, 'global_step/max_steps': '10/125', 'percentage': '8.00%', 'elapsed_time': '9s', 'remaining_time': '1m 54s', 'memory(GiB)': 18.88, 'train_speed(iter/s)': 1.004969}
+{'loss': 3.37463226, 'grad_norm': 4.41209364, 'learning_rate': 1.939e-05, 'token_acc': 0.39112903, 'epoch': 0.12, 'global_step/max_steps': '15/125', 'percentage': '12.00%', 'elapsed_time': '13s', 'remaining_time': '1m 38s', 'memory(GiB)': 18.88, 'train_speed(iter/s)': 1.114871}
+{'loss': 2.74005737, 'grad_norm': 5.62562084, 'learning_rate': 1.888e-05, 'token_acc': 0.45736434, 'epoch': 0.16, 'global_step/max_steps': '20/125', 'percentage': '16.00%', 'elapsed_time': '17s', 'remaining_time': '1m 30s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.160688}
+{'loss': 2.50640697, 'grad_norm': 3.7868154, 'learning_rate': 1.824e-05, 'token_acc': 0.47940075, 'epoch': 0.2, 'global_step/max_steps': '25/125', 'percentage': '20.00%', 'elapsed_time': '20s', 'remaining_time': '1m 23s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.204151}
+{'loss': 2.37011967, 'grad_norm': 3.60224628, 'learning_rate': 1.746e-05, 'token_acc': 0.53267974, 'epoch': 0.24, 'global_step/max_steps': '30/125', 'percentage': '24.00%', 'elapsed_time': '24s', 'remaining_time': '1m 17s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.233171}
+{'loss': 2.37954273, 'grad_norm': 6.14642239, 'learning_rate': 1.657e-05, 'token_acc': 0.48672566, 'epoch': 0.28, 'global_step/max_steps': '35/125', 'percentage': '28.00%', 'elapsed_time': '27s', 'remaining_time': '1m 11s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.257001}
+{'loss': 2.14542065, 'grad_norm': 7.06767607, 'learning_rate': 1.557e-05, 'token_acc': 0.5399061, 'epoch': 0.32, 'global_step/max_steps': '40/125', 'percentage': '32.00%', 'elapsed_time': '31s', 'remaining_time': '1m 6s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.275569}
+{'loss': 2.46992741, 'grad_norm': 4.36823177, 'learning_rate': 1.448e-05, 'token_acc': 0.46396396, 'epoch': 0.36, 'global_step/max_steps': '45/125', 'percentage': '36.00%', 'elapsed_time': '34s', 'remaining_time': '1m 2s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.290087}
+{'loss': 2.39119587, 'grad_norm': 5.35031796, 'learning_rate': 1.333e-05, 'token_acc': 0.45, 'epoch': 0.4, 'global_step/max_steps': '50/125', 'percentage': '40.00%', 'elapsed_time': '38s', 'remaining_time': '57s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.301722}
+{'loss': 2.53708782, 'grad_norm': 4.81265068, 'learning_rate': 1.212e-05, 'token_acc': 0.48333333, 'epoch': 0.44, 'global_step/max_steps': '55/125', 'percentage': '44.00%', 'elapsed_time': '41s', 'remaining_time': '53s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.310058}
+{'loss': 2.18230286, 'grad_norm': 6.60819149, 'learning_rate': 1.088e-05, 'token_acc': 0.52416357, 'epoch': 0.48, 'global_step/max_steps': '60/125', 'percentage': '48.00%', 'elapsed_time': '45s', 'remaining_time': '49s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.318584}
+{'loss': 1.86024895, 'grad_norm': 4.80198622, 'learning_rate': 9.62e-06, 'token_acc': 0.53900709, 'epoch': 0.52, 'global_step/max_steps': '65/125', 'percentage': '52.00%', 'elapsed_time': '49s', 'remaining_time': '45s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.32501}
+{'loss': 1.98240013, 'grad_norm': 4.22715044, 'learning_rate': 8.37e-06, 'token_acc': 0.56024096, 'epoch': 0.56, 'global_step/max_steps': '70/125', 'percentage': '56.00%', 'elapsed_time': '52s', 'remaining_time': '41s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.33023}
+{'loss': 2.2618309, 'grad_norm': 6.15401459, 'learning_rate': 7.15e-06, 'token_acc': 0.49056604, 'epoch': 0.6, 'global_step/max_steps': '75/125', 'percentage': '60.00%', 'elapsed_time': '56s', 'remaining_time': '37s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.335409}
+{'loss': 2.25724087, 'grad_norm': 8.27780628, 'learning_rate': 5.97e-06, 'token_acc': 0.52490421, 'epoch': 0.64, 'global_step/max_steps': '80/125', 'percentage': '64.00%', 'elapsed_time': '59s', 'remaining_time': '33s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.339793}
+{'loss': 2.17694454, 'grad_norm': 6.22767305, 'learning_rate': 4.86e-06, 'token_acc': 0.54035088, 'epoch': 0.68, 'global_step/max_steps': '85/125', 'percentage': '68.00%', 'elapsed_time': '1m 3s', 'remaining_time': '29s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.343614}
+{'loss': 1.9053894, 'grad_norm': 4.12277222, 'learning_rate': 3.82e-06, 'token_acc': 0.58680556, 'epoch': 0.72, 'global_step/max_steps': '90/125', 'percentage': '72.00%', 'elapsed_time': '1m 6s', 'remaining_time': '25s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.346883}
+{'loss': 1.96697903, 'grad_norm': 5.32393837, 'learning_rate': 2.88e-06, 'token_acc': 0.53307393, 'epoch': 0.76, 'global_step/max_steps': '95/125', 'percentage': '76.00%', 'elapsed_time': '1m 10s', 'remaining_time': '22s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.350013}
+{'loss': 1.95454826, 'grad_norm': 5.35107517, 'learning_rate': 2.06e-06, 'token_acc': 0.57971014, 'epoch': 0.8, 'global_step/max_steps': '100/125', 'percentage': '80.00%', 'elapsed_time': '1m 13s', 'remaining_time': '18s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.352784}
+{'loss': 2.08011742, 'grad_norm': 5.26452398, 'learning_rate': 1.36e-06, 'token_acc': 0.51750973, 'epoch': 0.84, 'global_step/max_steps': '105/125', 'percentage': '84.00%', 'elapsed_time': '1m 17s', 'remaining_time': '14s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.355106}
+{'loss': 1.89781666, 'grad_norm': 6.18081141, 'learning_rate': 8e-07, 'token_acc': 0.57801418, 'epoch': 0.88, 'global_step/max_steps': '110/125', 'percentage': '88.00%', 'elapsed_time': '1m 21s', 'remaining_time': '11s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.357111}
+{'loss': 2.2387455, 'grad_norm': 7.17142439, 'learning_rate': 3.8e-07, 'token_acc': 0.44745763, 'epoch': 0.92, 'global_step/max_steps': '115/125', 'percentage': '92.00%', 'elapsed_time': '1m 24s', 'remaining_time': '7s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.359022}
+{'loss': 1.72717228, 'grad_norm': 3.80263805, 'learning_rate': 1.1e-07, 'token_acc': 0.56313993, 'epoch': 0.96, 'global_step/max_steps': '120/125', 'percentage': '96.00%', 'elapsed_time': '1m 28s', 'remaining_time': '3s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.360357}
+{'loss': 2.22140141, 'grad_norm': 4.82461357, 'learning_rate': 0.0, 'token_acc': 0.53571429, 'epoch': 1.0, 'global_step/max_steps': '125/125', 'percentage': '100.00%', 'elapsed_time': '1m 31s', 'remaining_time': '0s', 'memory(GiB)': 20.87, 'train_speed(iter/s)': 1.362054}
+
+
+Val:   0%|          | 0/25 [00:00<?, ?it/s]
+Val:   8%|▊         | 2/25 [00:00<00:02,  9.77it/s]
+Val:  12%|█▏        | 3/25 [00:00<00:03,  7.00it/s]
+Val:  16%|█▌        | 4/25 [00:00<00:03,  6.18it/s]
+Val:  20%|██        | 5/25 [00:01<00:05,  3.36it/s]
+Val:  24%|██▍       | 6/25 [00:01<00:04,  3.81it/s]
+Val:  28%|██▊       | 7/25 [00:01<00:04,  4.15it/s]
+Val:  32%|███▏      | 8/25 [00:01<00:03,  4.34it/s]
+Val:  36%|███▌      | 9/25 [00:01<00:03,  4.58it/s]
+Val:  40%|████      | 10/25 [00:02<00:03,  4.75it/s]
+Val:  44%|████▍     | 11/25 [00:02<00:02,  4.88it/s]
+Val:  48%|████▊     | 12/25 [00:02<00:02,  5.01it/s]
+Val:  52%|█████▏    | 13/25 [00:02<00:02,  5.09it/s]
+Val:  56%|█████▌    | 14/25 [00:02<00:02,  5.22it/s]
+Val:  60%|██████    | 15/25 [00:03<00:01,  5.27it/s]
+Val:  64%|██████▍   | 16/25 [00:03<00:01,  5.31it/s]
+Val:  68%|██████▊   | 17/25 [00:03<00:01,  5.29it/s]
+Val:  72%|███████▏  | 18/25 [00:03<00:01,  5.29it/s]
+Val:  76%|███████▌  | 19/25 [00:03<00:01,  5.33it/s]
+Val:  80%|████████  | 20/25 [00:03<00:00,  5.35it/s]
+Val:  84%|████████▍ | 21/25 [00:04<00:00,  5.36it/s]
+Val:  88%|████████▊ | 22/25 [00:04<00:00,  5.36it/s]
+Val:  92%|█████████▏| 23/25 [00:04<00:00,  5.34it/s]
+Val:  96%|█████████▌| 24/25 [00:04<00:00,  5.22it/s]
+Val: 100%|██████████| 25/25 [00:05<00:00,  4.74it/s]
+                                                        
+
+                                                    
+
+Train: 100%|██████████| 125/125 [01:37<00:00,  1.40it/s]
+Val: 100%|██████████| 25/25 [00:05<00:00,  4.74it/s]
+Train: 100%|██████████| 125/125 [01:37<00:00,  1.40it/s]
+Val: 100%|██████████| 25/25 [00:05<00:00,  4.98it/s]
+[INFO:swift] Saving model checkpoint to /mnt/markwen/medico_quick_run/v2-20251224-060223/checkpoint-125
+
+                                                        
+
+Train: 100%|██████████| 125/125 [01:37<00:00,  1.40it/s]
+Train: 100%|██████████| 125/125 [01:37<00:00,  1.40it/s]
+Train: 100%|██████████| 125/125 [01:37<00:00,  1.28it/s]
+[INFO:swift] last_model_checkpoint: /mnt/markwen/medico_quick_run/v2-20251224-060223/checkpoint-125
+[INFO:swift] best_model_checkpoint: /mnt/markwen/medico_quick_run/v2-20251224-060223/checkpoint-125
+[INFO:swift] images_dir: /mnt/markwen/medico_quick_run/v2-20251224-060223/images
+[INFO:swift] End time of running main: 2025-12-24 06:04:25.357318
+{'eval_loss': 1.86924255, 'eval_runtime': 5.5172, 'eval_samples_per_second': 18.125, 'eval_steps_per_second': 4.531, 'eval_token_acc': 0.56412053, 'epoch': 1.0, 'global_step/max_steps': '125/125', 'percentage': '100.00%', 'elapsed_time': '1m 37s', 'remaining_time': '0s', 'memory(GiB)': 29.46, 'train_speed(iter/s)': 1.284762}
+{'train_runtime': 97.8718, 'train_samples_per_second': 5.109, 'train_steps_per_second': 1.277, 'train_loss': 2.33195962, 'epoch': 1.0, 'global_step/max_steps': '125/125', 'percentage': '100.00%', 'elapsed_time': '1m 37s', 'remaining_time': '0s', 'memory(GiB)': 29.46, 'train_speed(iter/s)': 1.27736}
+
+================================================================================
+End time: 2025-12-24 06:04:27.272835
+Return code: 0
+================================================================================

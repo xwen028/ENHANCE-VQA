@@ -1,0 +1,71 @@
+================================================================================
+MEDICO 2025 QUICK BASELINE - TRAINING LOG
+================================================================================
+Start time: 2025-12-22 19:27:52.331269
+Dataset: SimulaMet/Kvasir-VQA-x1
+Train samples: 500
+Eval samples: 100
+Seed: 42
+Effective batch size: 8
+Total training steps: 62
+================================================================================
+
+run sh: `/usr/bin/python3 /home/xingdi/.local/lib/python3.10/site-packages/swift/cli/sft.py`
+[INFO:swift] Successfully registered `/home/xingdi/.local/lib/python3.10/site-packages/swift/llm/dataset/data/dataset_info.json`.
+[INFO:swift] rank: -1, local_rank: -1, world_size: 1, local_world_size: 1
+Traceback (most recent call last):
+  File "/home/xingdi/.local/lib/python3.10/site-packages/swift/cli/sft.py", line 20, in <module>
+    sft_main()
+  File "/home/xingdi/.local/lib/python3.10/site-packages/swift/llm/train/sft.py", line 364, in sft_main
+    return SwiftSft(args).main()
+  File "/home/xingdi/.local/lib/python3.10/site-packages/swift/llm/train/sft.py", line 29, in __init__
+    super().__init__(args)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/swift/llm/base.py", line 19, in __init__
+    self.args = self._parse_args(args)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/swift/llm/base.py", line 31, in _parse_args
+    args, remaining_argv = parse_args(self.args_class, args)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/swift/utils/utils.py", line 188, in parse_args
+    args, remaining_args = parser.parse_args_into_dataclasses(argv, return_remaining_strings=True)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/transformers/hf_argparser.py", line 345, in parse_args_into_dataclasses
+    obj = dtype(**inputs)
+  File "<string>", line 331, in __init__
+  File "/home/xingdi/.local/lib/python3.10/site-packages/swift/llm/argument/train_args.py", line 206, in __post_init__
+    BaseArguments.__post_init__(self)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/swift/llm/argument/base_args/base_args.py", line 196, in __post_init__
+    ModelArguments.__post_init__(self)
+  File "/home/xingdi/.local/lib/python3.10/site-packages/swift/llm/argument/base_args/model_args.py", line 212, in __post_init__
+    raise ValueError(f'Please set --model <model_id_or_path>`, model: {self.model}')
+ValueError: Please set --model <model_id_or_path>`, model: None
+/bin/sh: 2: --model_type: not found
+/bin/sh: 3: --model_id_or_path: not found
+/bin/sh: 4: --dataset_json_path: not found
+/bin/sh: 5: --val_dataset_json_path: not found
+/bin/sh: 6: --sft_type: not found
+/bin/sh: 7: --lora_rank: not found
+/bin/sh: 8: --lora_alpha: not found
+/bin/sh: 9: --lora_dropout: not found
+/bin/sh: 10: --lora_target_modules: not found
+/bin/sh: 11: --quantization_bit: not found
+/bin/sh: 12: --bnb_4bit_quant_type: not found
+/bin/sh: 13: --num_train_epochs: not found
+/bin/sh: 14: --per_device_train_batch_size: not found
+/bin/sh: 15: --per_device_eval_batch_size: not found
+/bin/sh: 16: --gradient_accumulation_steps: not found
+/bin/sh: 17: --learning_rate: not found
+/bin/sh: 18: --weight_decay: not found
+/bin/sh: 19: --warmup_ratio: not found
+/bin/sh: 20: --max_length: not found
+/bin/sh: 21: --gradient_checkpointing: not found
+/bin/sh: 22: --freeze_vit: not found
+/bin/sh: 23: --eval_strategy: not found
+/bin/sh: 24: --logging_steps: not found
+/bin/sh: 25: --save_strategy: not found
+/bin/sh: 26: --save_total_limit: not found
+/bin/sh: 27: --output_dir: not found
+/bin/sh: 28: --seed: not found
+/bin/sh: 29: --report_to: not found
+
+================================================================================
+End time: 2025-12-22 19:28:11.619260
+Return code: 127
+================================================================================

@@ -1,0 +1,124 @@
+# SeViLA Training Configuration
+# ==============================
+# Configuration for training SeViLA on Duke laryngoscopy dataset
+# 
+# Author: Mark
+# Date: January 2026
+
+# Data Configuration
+data:
+  data_root: "/mnt/markwen/sevila_comprehensive/data"
+  qa_json_path: "/mnt/markwen/sevila_comprehensive/data/qa_pairs/temporal_qa.json"
+  labels_csv_path: "/mnt/markwen/sevila_comprehensive/data/metadata/duke_labels_full.csv"
+  
+  # Frame extraction strategy: ['uniform', 'iframe', 'adaptive', 'maxdensity']
+  frame_strategy: "uniform"
+  num_frames: 32  # 32 for uniform/adaptive, 64 for maxdensity
+  
+  # Data splits (video-level to avoid leakage)
+  train_ratio: 0.70  # ~92 videos
+  val_ratio: 0.15    # ~20 videos
+  test_ratio: 0.15   # ~20 videos
+  random_seed: 42
+
+# Model Configuration
+model:
+  # BLIP-2 model name
+  blip2_model: "Salesforce/blip2-flan-t5-xl"
+  
+  # Architecture
+  num_keyframes: 4  # k=4 frames selected by Localizer
+  
+  # Freezing strategy
+  freeze_vision: true   # Freeze ViT-g (1B params)
+  freeze_llm: true      # Freeze FlanT5-xl (2.7B params)
+  # Only Q-Formers are trainable (106M + 106M = 213M params)
+
+# Training Configuration
+training:
+  # Training stages
+  stage: "forward_chain"  # ['forward_chain', 'reverse_chain', 'full']
+  
+  # Optimization
+  batch_size: 4  # Reduced for 24GB GPU (was 8 on 46GB GPU)
+  gradient_accumulation_steps: 2  # Effective batch size = 4 * 2 = 8
+  num_epochs: 10
+  learning_rate: 1.0e-4
+  weight_decay: 0.01
+  warmup_steps: 100
+  max_grad_norm: 1.0
+  
+  # Optimization: use mixed precision for memory efficiency
+  use_amp: true  # Automatic Mixed Precision (FP16)
+  
+  # Checkpointing
+  save_every_n_epochs: 1
+  checkpoint_dir: "/mnt/markwen/sevila_comprehensive/checkpoints"
+  
+  # Best model selection criterion
+  # Options: 'exact_match', 'meteor', 'rouge_l', 'bleu'
+  best_metric: "meteor"  # Use semantic similarity (Prof Lam's recommendation)
+  best_metric_threshold: 0.5  # Save model if METEOR > 0.5
+
+# Evaluation Metrics Configuration
+metrics:
+  # Track all metrics during training
+  compute_during_training: true
+  
+  # Metrics to compute
+  exact_match: true      # String exact match (for baseline comparison)
+  meteor: true           # Semantic similarity (RECOMMENDED)
+  rouge_l: true          # Longest common subsequence
+  bleu: true             # N-gram matching
+  
+  # Evaluation frequency
+  eval_every_n_steps: 50  # Evaluate on validation set every 50 steps
+  
+  # Per-attribute analysis
+  track_per_attribute: true  # Track accuracy for each of 14 attributes
+
+# Logging Configuration
+logging:
+  # Experiment tracking
+  use_wandb: false  # Set to true if you want Weights & Biases logging
+  wandb_project: "sevila-duke"
+  wandb_entity: null  # Your W&B username
+  
+  # TensorBoard logging
+  use_tensorboard: true
+  tensorboard_dir: "/mnt/markwen/sevila_comprehensive/runs"
+  
+  # Console logging
+  log_every_n_steps: 10
+  verbose: true
+
+# Hardware Configuration
+hardware:
+  device: "cuda"  # Use GPU
+  num_workers: 4  # Data loading workers
+  pin_memory: true
+  
+  # GPU memory management
+  empty_cache_every_n_steps: 50  # Clear GPU cache periodically
+  
+  # For 24GB GPU constraint
+  max_batch_size: 4
+  enable_gradient_checkpointing: false  # Set to true if OOM errors
+
+# Ablation Study Configuration
+ablation:
+  # Compare different frame extraction strategies
+  strategies_to_compare:
+    - "uniform"      # Baseline (32 frames)
+    - "iframe"       # Codec keyframes
+    - "adaptive"     # Motion-aware sampling
+    - "maxdensity"   # Dense sampling (64 frames)
+  
+  # Run ablation study
+  run_ablation: false  # Set to true to run all strategies
+
+# Reproducibility
+reproducibility:
+  seed: 42
+  deterministic: true  # Use deterministic algorithms (may be slower)
+  benchmark: false     # Don't use cudnn benchmark for reproducibility

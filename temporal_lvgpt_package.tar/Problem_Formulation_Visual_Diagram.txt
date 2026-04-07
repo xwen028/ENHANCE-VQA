@@ -1,0 +1,317 @@
+# Problem Formulation: Visual Diagram
+## Temporal LV-GPT on Duke Laryngoscopy VQA
+
+================================================================================
+PROBLEM FORMULATION OVERVIEW
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                          TASK DEFINITION                                     │
+│                                                                              │
+│  Multi-class Video Question Answering (Video-VQA)                           │
+│                                                                              │
+│  Given: (Video V, Question Q)                                               │
+│  Predict: Answer A from 73-class vocabulary                                 │
+│                                                                              │
+│  Mathematical: P(A | V, Q)                                                  │
+│  Type: Discriminative classification (not generative)                       │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+                                      ↓
+
+================================================================================
+INPUT SPECIFICATION
+================================================================================
+
+┌───────────────────────────────────┐    ┌──────────────────────────────────┐
+│        INPUT 1: VIDEO (V)         │    │     INPUT 2: QUESTION (Q)        │
+│                                   │    │                                  │
+│  Raw Format:                      │    │  Raw Format:                     │
+│  • MP4 video file                 │    │  • English text string           │
+│  • Duration: 5-165 seconds        │    │  • Length: 5-20 words            │
+│  • Frame rate: 30 fps             │    │                                  │
+│  • Resolution: Variable           │    │  Example:                        │
+│                                   │    │  "Are the vocal folds moving     │
+│  Processing:                      │    │   normally?"                     │
+│  • Extract 16 I-frames            │    │                                  │
+│  • Uniform temporal sampling      │    │  Processing:                     │
+│  • Resize to 224×224              │    │  • GPT-2 tokenization (BPE)      │
+│  • ImageNet normalization         │    │  • Convert to token IDs          │
+│                                   │    │                                  │
+│  Final Tensor:                    │    │  Final Tensor:                   │
+│  [Batch, 16, 3, 224, 224]        │    │  [Batch, seq_len]                │
+│     │    │   │    │                │    │     │       │                    │
+│     │    │   │    └─ Width        │    │     │       └─ Token count       │
+│     │    │   └────── Height       │    │     └───────── Batch size        │
+│     │    └────────── RGB          │    │                                  │
+│     └─────────────── 16 frames    │    │                                  │
+│                                   │    │                                  │
+└───────────────────────────────────┘    └──────────────────────────────────┘
+
+                                      ↓
+
+================================================================================
+MODEL PROCESSING
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                              │
+│   VIDEO PATH:                          QUESTION PATH:                       │
+│                                                                              │
+│   16 frames [16,3,224,224]            Question tokens [seq_len]            │
+│          ↓                                     ↓                             │
+│   ResNet-50 (FROZEN)                   GPT-2 Encoder (FROZEN)              │
+│   25.6M parameters                     117M parameters                      │
+│   Per-frame: [2048]                    Output: [768]                        │
+│          ↓                                                                   │
+│   16 × [2048] embeddings                                                    │
+│          ↓                                                                   │
+│   Masked Mean Pooling                                                       │
+│   formula: Σ(emb×mask)/Σ(mask)                                             │
+│          ↓                                                                   │
+│   Video embedding: [2048]                                                   │
+│          ↓                                                                   │
+│   Vision Projection (TRAINABLE)                                             │
+│   Linear: 2048 → 768                                                        │
+│   1.57M parameters                                                          │
+│          ↓                                                                   │
+│   Projected video: [768]               Question: [768]                     │
+│          └─────────────┬─────────────────┘                                  │
+│                        ↓                                                     │
+│                 FUSION: Element-wise Addition                               │
+│                 Fused representation: [768]                                 │
+│                        ↓                                                     │
+│                 Classification Head (TRAINABLE)                             │
+│                 2-layer MLP:                                                │
+│                 FC1: 768 → 512 (ReLU + Dropout)                            │
+│                 FC2: 512 → 73                                               │
+│                 0.43M parameters                                            │
+│                        ↓                                                     │
+│                 Logits: [Batch, 73]                                         │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+                                      ↓
+
+================================================================================
+OUTPUT SPECIFICATION
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                         OUTPUT: ANSWER (A)                                   │
+│                                                                              │
+│  Format: Single class index from 0 to 72                                    │
+│                                                                              │
+│  Model Output: Logits tensor [Batch, 73]                                    │
+│  Prediction: argmax(logits) → class with highest score                      │
+│                                                                              │
+│  73-Class Vocabulary (examples):                                            │
+│  ┌────────────────────────────────────────────────────────────────────┐    │
+│  │ Class 0:  yes                                                       │    │
+│  │ Class 1:  no                                                        │    │
+│  │ Class 2:  yes, normal movement                                      │    │
+│  │ Class 3:  yes, complete closure                                     │    │
+│  │ Class 4:  no, immobile                                              │    │
+│  │ Class 5:  no, incomplete closure                                    │    │
+│  │ Class 6:  left                                                      │    │
+│  │ Class 7:  right                                                     │    │
+│  │ Class 8:  bilateral                                                 │    │
+│  │ Class 9:  clearing                                                  │    │
+│  │ Class 10: pooling                                                   │    │
+│  │ ...                                                                 │    │
+│  │ Class 72: vocal fold atrophy with complete glottic closure         │    │
+│  └────────────────────────────────────────────────────────────────────┘    │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+                                      ↓
+
+================================================================================
+TRAINING OBJECTIVE
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                           LOSS FUNCTION                                      │
+│                                                                              │
+│  Cross-Entropy Loss:                                                         │
+│                                                                              │
+│    L = -log(P(A_true | V, Q))                                               │
+│      = -log(softmax(f(V, Q))[A_true])                                       │
+│                                                                              │
+│  Where:                                                                      │
+│    f(V, Q) = model forward pass → logits [73,]                              │
+│    A_true = ground-truth class index                                        │
+│    softmax(logits)[A_true] = predicted probability for correct class        │
+│                                                                              │
+│  Batch Loss:                                                                 │
+│    L_batch = (1/N) × Σ L_i  where N = batch size (8)                        │
+│                                                                              │
+│  ┌───────────────────────────────────────────────────────────────────┐     │
+│  │                    OPTIMIZATION DETAILS                            │     │
+│  │                                                                    │     │
+│  │  Optimizer: AdamW                                                  │     │
+│  │  Learning Rate: 1e-4                                               │     │
+│  │  Weight Decay: 0.01                                                │     │
+│  │  LR Schedule: 3-epoch warmup + cosine decay                        │     │
+│  │  Batch Size: 8                                                     │     │
+│  │  Epochs: 5                                                         │     │
+│  │                                                                    │     │
+│  │  Trainable Parameters: 2.0M (1.4% of 143M total)                  │     │
+│  │    • Vision projection: 1.57M (2048→768)                          │     │
+│  │    • Classification head: 0.43M (768→512→73)                      │     │
+│  │                                                                    │     │
+│  │  Frozen Parameters: 141M (98.6%)                                  │     │
+│  │    • ResNet-50: 25.6M                                              │     │
+│  │    • GPT-2: 117M                                                   │     │
+│  └───────────────────────────────────────────────────────────────────┘     │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+                                      ↓
+
+================================================================================
+EVALUATION PROTOCOL
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                        PRIMARY METRIC                                        │
+│                                                                              │
+│  Exact Match Accuracy:                                                       │
+│                                                                              │
+│    Accuracy = (Correct predictions) / (Total predictions)                   │
+│                                                                              │
+│  A prediction is correct iff:                                                │
+│    argmax(predicted_logits) == ground_truth_class_index                     │
+│                                                                              │
+│  Note: Strict exact match - no partial credit!                              │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                        DATASET SPLITS                                        │
+│                                                                              │
+│  Total: 2,120 QA pairs from 132 videos                                      │
+│                                                                              │
+│  ┌───────────────────────────────────────────────────────────────────┐     │
+│  │                        Patient-Level Split                         │     │
+│  │                   (Prevents Data Leakage)                          │     │
+│  ├───────────────────────────────────────────────────────────────────┤     │
+│  │                                                                    │     │
+│  │  Training Set (70%):                                               │     │
+│  │    • 1,484 QA pairs from 92 videos                                │     │
+│  │    • Used for parameter updates                                   │     │
+│  │    • Average: 10.5 QA pairs per video                             │     │
+│  │                                                                    │     │
+│  │  Validation Set (15%):                                             │     │
+│  │    • 318 QA pairs from 20 videos                                  │     │
+│  │    • Used for hyperparameter tuning                               │     │
+│  │    • Best model selection (highest val accuracy)                  │     │
+│  │                                                                    │     │
+│  │  Test Set (15%):                                                   │     │
+│  │    • 318 QA pairs from 20 videos                                  │     │
+│  │    • Held-out, never seen during training                         │     │
+│  │    • Final evaluation only                                        │     │
+│  │                                                                    │     │
+│  │  Split Strategy: Ensure no patient appears in multiple splits     │     │
+│  │                                                                    │     │
+│  └───────────────────────────────────────────────────────────────────┘     │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                           RESULTS                                            │
+│                                                                              │
+│  Overall Test Accuracy: 48.2%                                                │
+│                                                                              │
+│  Baselines:                                                                  │
+│    • Random: 1.37% (1/73 chance)                                            │
+│    • Majority class: 47.48% (always predict "no")                           │
+│                                                                              │
+│  Per-Question-Type Accuracy:                                                 │
+│    • Vocal cord movement: 65.0% ⭐ (best)                                    │
+│    • Glottic closure: 52.3%                                                  │
+│    • Supraglottic collapse: 48.1%                                            │
+│    • Secretions: 32.5% (worst - multi-class challenge)                      │
+│                                                                              │
+│  Training Time: 1.5 hours (5 epochs on L40S GPU)                            │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+KEY DESIGN DECISIONS
+================================================================================
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                                                                              │
+│  1. 73-Class Classification (NOT Free-form Text Generation)                 │
+│     Rationale:                                                               │
+│       • Cleaner evaluation (exact match vs BLEU/ROUGE)                       │
+│       • Faster inference (single pass vs autoregressive)                     │
+│       • Better for small dataset (73-way vs unbounded vocab)                 │
+│       • All Duke answers fit in 73 classes                                   │
+│                                                                              │
+│  2. Frozen Encoders (Train only 1.4%)                                        │
+│     Rationale:                                                               │
+│       • Small dataset (1,484 samples) → overfitting risk                     │
+│       • Leverage pretrained knowledge (ImageNet + web text)                  │
+│       • Faster training (1.5 hours vs days)                                  │
+│       • Parameter efficient                                                  │
+│                                                                              │
+│  3. Masked Mean Pooling (NOT LSTM/Transformer)                               │
+│     Rationale:                                                               │
+│       • Handles variable-length videos fairly                                │
+│       • Simple baseline before complex models                                │
+│       • Zero learnable parameters (prevents overfitting)                     │
+│       • Proven in video action recognition                                   │
+│                                                                              │
+│  4. 16 I-Frames (NOT All Frames)                                             │
+│     Rationale:                                                               │
+│       • Temporal coverage (5-165s videos)                                    │
+│       • GPU memory constraint (48GB VRAM)                                    │
+│       • I-frames: compression-artifact-free                                  │
+│       • Standard in surgical VQA (8-16 frames)                               │
+│                                                                              │
+│  5. Patient-Level Split (NOT Random Split)                                   │
+│     Rationale:                                                               │
+│       • Realistic generalization evaluation                                  │
+│       • Prevents data leakage from same patient                              │
+│       • Medical ML best practice                                             │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
+PROBLEM CONSTRAINTS
+================================================================================
+
+┌──────────────────────────────┬───────────────────────────────────────────────┐
+│  DATA CONSTRAINTS            │  COMPUTATIONAL CONSTRAINTS                    │
+├──────────────────────────────┼───────────────────────────────────────────────┤
+│                              │                                               │
+│  • Small dataset:            │  • GPU memory: 48GB VRAM                      │
+│    1,484 training samples    │    Limits frame count and batch size          │
+│    (vs 100K+ in general VQA) │                                               │
+│                              │  • Training time:                             │
+│  • Class imbalance:          │    Must be reasonable (<1 day)                │
+│    "no" = 47.48%             │    Achieved: 1.5 hours                        │
+│    Many rare classes <10     │                                               │
+│                              │  • Inference speed:                           │
+│  • Variable length:          │    Must process video in real-time            │
+│    5-165 seconds (33× diff)  │    for clinical deployment                    │
+│                              │                                               │
+└──────────────────────────────┴───────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│  TASK DIFFICULTY                                                             │
+│                                                                              │
+│  • Temporal reasoning required:                                              │
+│    Cannot answer from single frame (vocal cord movement, closure pattern)    │
+│                                                                              │
+│  • Medical expertise needed:                                                 │
+│    Requires understanding laryngeal anatomy and pathology                    │
+│                                                                              │
+│  • Multi-class discrimination:                                               │
+│    73-way classification harder than binary                                  │
+│                                                                              │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+================================================================================
